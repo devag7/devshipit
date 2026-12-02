@@ -1,5 +1,7 @@
 # devshipit.com
 
+![devshipit.com home page](docs/screenshot.png)
+
 Source for [devshipit.com](https://devshipit.com), the portfolio and product site of Dev Agarwalla.
 
 Plain HTML and CSS in `public/`, served by a small Cloudflare Worker (`src/`).
