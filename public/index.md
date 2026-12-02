@@ -22,9 +22,9 @@ HR and payroll software for Indian companies: PF, ESI, professional tax, LWF and
 
 ### RentWise (Live)
 
-A rental platform for Bangalore with automated listing collection, real-time updates, map search and role-based access.
+Is your Bangalore rent fair? RentWise prices every listing against the median of real comparable listings, with a rent index, area pages and alerts.
 
-[Case study](https://devshipit.com/work/rentwise/) | [Source](https://github.com/devag7/rentwise)
+[Open](https://rentwise.devshipit.com) | [Case study](https://devshipit.com/work/rentwise/) | [Source](https://github.com/devag7/rentwise)
 
 ### Indian Option MCP (On npm)
 

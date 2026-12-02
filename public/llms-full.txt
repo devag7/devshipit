@@ -26,9 +26,9 @@ HR and payroll software for Indian companies: PF, ESI, professional tax, LWF and
 
 ### RentWise (Live)
 
-A rental platform for Bangalore with automated listing collection, real-time updates, map search and role-based access.
+Is your Bangalore rent fair? RentWise prices every listing against the median of real comparable listings, with a rent index, area pages and alerts.
 
-[Case study](https://devshipit.com/work/rentwise/) | [Source](https://github.com/devag7/rentwise)
+[Open](https://rentwise.devshipit.com) | [Case study](https://devshipit.com/work/rentwise/) | [Source](https://github.com/devag7/rentwise)
 
 ### Indian Option MCP (On npm)
 
@@ -128,11 +128,11 @@ Stack: NestJS, Prisma, PostgreSQL, Next.js, Supabase, Vercel, Razorpay, Expo
 
 ## RentWise (Live)
 
-A rental platform for Bangalore with automated listing collection, real-time updates, map search and role-based access.
+Is your Bangalore rent fair? RentWise prices every listing against the median of real comparable listings, with a rent index, area pages and alerts.
 
 Stack: Next.js, TypeScript, PostgreSQL, Redis, Socket.io, Docker, Playwright, Mapbox GL JS, Supabase
 
-[RentWise case study](https://devshipit.com/work/rentwise/) | [Source](https://github.com/devag7/rentwise)
+[RentWise case study](https://devshipit.com/work/rentwise/) | [Live product or package](https://rentwise.devshipit.com) | [Source](https://github.com/devag7/rentwise)
 
 ## Indian Option MCP (On npm)
 

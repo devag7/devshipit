@@ -298,7 +298,7 @@ GITHUB = "https://github.com/devag7"
 PERSON_NODE = {
     "@type": "Person", "@id": DEV_ID, "name": "Dev Agarwalla", "alternateName": ["devag7", "DevAgarwalla"], "url": ME + "/",
     "disambiguatingDescription": "Software engineer in Bengaluru, India, known as devag7 on GitHub; founder of AEOLedger (answer engine optimization) and DevShipIt, builder of JantaHR, Indian Option MCP and linkedin-mcp. Spelled Agarwalla, not Agarwal.",
-    "description": "Founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS (aeoledger.com). Full-stack and applied AI engineer in Bengaluru, India. Builds and ships products under the name DevShipIt: JantaHR (HR and payroll software for Indian companies), RentWise (a rental platform for Bangalore), Indian Option MCP (NSE options analytics for AI assistants), linkedin-mcp (a LinkedIn integration for AI assistants) and ISP Evidence (an Android app), and takes freelance web development projects.",
+    "description": "Founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS (aeoledger.com). Full-stack and applied AI engineer in Bengaluru, India. Builds and ships products under the name DevShipIt: JantaHR (HR and payroll software for Indian companies), RentWise (fair-rent checks for Bangalore), Indian Option MCP (NSE options analytics for AI assistants), linkedin-mcp (a LinkedIn integration for AI assistants) and ISP Evidence (an Android app), and takes freelance web development projects.",
     "jobTitle": "Founder, AEOLedger",
     "worksFor": {"@type": "Organization", "@id": "https://aeoledger.com/#org", "name": "AEOLedger", "url": "https://aeoledger.com/"},
     "affiliation": {"@type": "CollegeOrUniversity", "name": "BITS Pilani"},
@@ -476,7 +476,7 @@ def home():
         <div>
           <p class="status">Live</p>
           <h3>RentWise</h3>
-          <p>A rental platform for Bangalore with automated listing collection, real-time updates, map search and role-based access.</p>
+          <p>Is your Bangalore rent fair? RentWise prices every listing against the median of real comparable listings, with a rent index, area pages and alerts.</p>
           <ul class="tags"><li class="tag">Next.js</li><li class="tag">TypeScript</li><li class="tag">PostgreSQL</li><li class="tag">Socket.io</li></ul>
         </div>
       </a>
@@ -1086,7 +1086,7 @@ EXPERIENCE = [
 AGENT_PROFILE["experience"] = EXPERIENCE
 AGENT_PROJECTS = [
     {"slug": "jantahr", "name": "JantaHR", "status": "Live", "stack": ["NestJS", "Prisma", "PostgreSQL", "Next.js", "Supabase", "Vercel", "Razorpay", "Expo"], "summary": "HR and payroll software for Indian companies: PF, ESI, professional tax, LWF and TDS every month, filing-ready files and a compliance calendar. Open source under AGPL-3.0.", "url": "https://jantahr.devshipit.com", "case_study": SITE + "/work/jantahr/", "source": "https://github.com/devag7/jantahr"},
-    {"slug": "rentwise", "name": "RentWise", "status": "Live", "stack": ["Next.js", "TypeScript", "PostgreSQL", "Redis", "Socket.io", "Docker", "Playwright", "Mapbox GL JS", "Supabase"], "summary": "A rental platform for Bangalore with automated listing collection, real-time updates, map search and role-based access.", "case_study": SITE + "/work/rentwise/", "source": "https://github.com/devag7/rentwise"},
+    {"slug": "rentwise", "name": "RentWise", "status": "Live", "stack": ["Next.js", "TypeScript", "PostgreSQL", "Redis", "Socket.io", "Docker", "Playwright", "Mapbox GL JS", "Supabase"], "summary": "Is your Bangalore rent fair? RentWise prices every listing against the median of real comparable listings, with a rent index, area pages and alerts.", "url": "https://rentwise.devshipit.com", "case_study": SITE + "/work/rentwise/", "source": "https://github.com/devag7/rentwise"},
     {"slug": "indian-option-mcp", "name": "Indian Option MCP", "status": "On npm", "stack": ["TypeScript", "Node.js", "MCP"], "summary": "A free, open-source MCP server for Indian options (NSE F&O): live option chains, Greeks, 34 strategies, open interest, max pain and IV against realised volatility, inside any AI assistant.", "url": "https://www.npmjs.com/package/indian-option-mcp", "case_study": SITE + "/work/indian-option-mcp/", "source": "https://github.com/devag7/Indian-Option-MCP"},
     {"slug": "linkedin-mcp", "name": "linkedin-mcp", "status": "On npm", "stack": ["TypeScript", "Node.js", "MCP"], "summary": "A 24-tool LinkedIn integration for AI assistants, with a built-in safety layer and gated writes.", "url": "https://www.npmjs.com/package/linkedin-mcp-tools", "case_study": SITE + "/work/linkedin-mcp/", "source": "https://github.com/devag7/linkedin-mcp"},
     {"slug": "isp-evidence", "name": "ISP Evidence", "status": "In testing", "stack": ["Android"], "summary": "An Android app that logs connection drops, latency and jitter, then exports a PDF report you can attach to an ISP complaint.", "case_study": SITE + "/work/isp-evidence/"},

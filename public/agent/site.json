@@ -86,7 +86,8 @@
         "Mapbox GL JS",
         "Supabase"
       ],
-      "summary": "A rental platform for Bangalore with automated listing collection, real-time updates, map search and role-based access.",
+      "summary": "Is your Bangalore rent fair? RentWise prices every listing against the median of real comparable listings, with a rent index, area pages and alerts.",
+      "url": "https://rentwise.devshipit.com",
       "case_study": "https://devshipit.com/work/rentwise/",
       "source": "https://github.com/devag7/rentwise"
     },
