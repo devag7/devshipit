@@ -12,5 +12,7 @@
   "routes": [
     { "pattern": "devshipit.com", "custom_domain": true },
     { "pattern": "www.devshipit.com", "custom_domain": true }
-  ]
+  ],
+  // Needed for `wrangler preview`, which Workers Builds runs on pull request branches.
+  "previews": {}
 }
