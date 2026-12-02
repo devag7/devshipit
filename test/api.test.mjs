@@ -35,7 +35,7 @@ test("api: index lists every endpoint in the OpenAPI document", async () => {
 test("api: data endpoints return the site facts", async () => {
   assert.equal((await (await get("/api/v1/profile")).json()).brand, "DevShipIt");
   const { projects } = await (await get("/api/v1/projects")).json();
-  assert.deepEqual(projects.map((p) => p.slug), ["jantahr", "rentwise", "linkedin-mcp", "isp-evidence"]);
+  assert.deepEqual(projects.map((p) => p.slug), ["jantahr", "rentwise", "indian-option-mcp", "linkedin-mcp", "isp-evidence"]);
   for (const p of projects) {
     const one = await (await get(`/api/v1/projects/${p.slug}`)).json();
     assert.equal(one.name, p.name);

@@ -72,7 +72,7 @@ export const openapi = {
         operationId: "listProjects",
         tags: ["Work"],
         summary: "List products and case studies",
-        description: "Lists every product Dev has built (JantaHR, RentWise, linkedin-mcp, ISP Evidence) with its slug, status, one-line summary and links to the live product, source code and case study.",
+        description: "Lists every product Dev has built (JantaHR, RentWise, Indian Option MCP, linkedin-mcp, ISP Evidence) with its slug, status, one-line summary and links to the live product, source code and case study.",
         responses: {
           200: jsonOk("All projects.", { type: "object", required: ["projects"], properties: { projects: { type: "array", items: ref("Project") } } }),
           503: problemRef("Unavailable"),
@@ -89,7 +89,7 @@ export const openapi = {
         parameters: [{
           name: "slug", in: "path", required: true,
           description: "Project slug: lowercase letters, digits and hyphens.",
-          schema: { type: "string", pattern: "^[a-z0-9-]{1,40}$", examples: ["jantahr", "rentwise", "linkedin-mcp", "isp-evidence"] },
+          schema: { type: "string", pattern: "^[a-z0-9-]{1,40}$", examples: ["jantahr", "rentwise", "indian-option-mcp", "linkedin-mcp", "isp-evidence"] },
         }],
         responses: {
           200: jsonOk("The project.", ref("Project")),

@@ -91,16 +91,32 @@
       "source": "https://github.com/devag7/rentwise"
     },
     {
+      "slug": "indian-option-mcp",
+      "name": "Indian Option MCP",
+      "status": "On npm",
+      "stack": [
+        "TypeScript",
+        "Node.js",
+        "MCP"
+      ],
+      "summary": "A free, open-source MCP server for Indian options (NSE F&O): live option chains, Greeks, 34 strategies, open interest, max pain and IV against realised volatility, inside any AI assistant.",
+      "url": "https://www.npmjs.com/package/indian-option-mcp",
+      "case_study": "https://devshipit.com/work/indian-option-mcp/",
+      "source": "https://github.com/devag7/Indian-Option-MCP"
+    },
+    {
       "slug": "linkedin-mcp",
       "name": "linkedin-mcp",
       "status": "On npm",
       "stack": [
+        "TypeScript",
         "Node.js",
         "MCP"
       ],
-      "summary": "A 36-tool LinkedIn integration for AI assistants, with caching, rate limiting and retries.",
+      "summary": "A 24-tool LinkedIn integration for AI assistants, with a built-in safety layer and gated writes.",
       "url": "https://www.npmjs.com/package/linkedin-mcp-tools",
-      "case_study": "https://devshipit.com/work/linkedin-mcp/"
+      "case_study": "https://devshipit.com/work/linkedin-mcp/",
+      "source": "https://github.com/devag7/linkedin-mcp"
     },
     {
       "slug": "isp-evidence",
@@ -188,7 +204,7 @@
     },
     {
       "question": "Who will build my project?",
-      "answer": "Dev Agarwalla, personally. He is the founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS, shipped three MERN applications to production as a full-stack intern at Cyber Secure India, and has built and shipped four products of his own."
+      "answer": "Dev Agarwalla, personally. He is the founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS, shipped three MERN applications to production as a full-stack intern at Cyber Secure India, and has built and shipped five products of his own."
     },
     {
       "question": "What is DevShipIt, and how is it related to JantaHR?",
@@ -210,7 +226,7 @@
     {
       "path": "/work/",
       "title": "Work and case studies by Dev Agarwalla | DevShipIt",
-      "description": "Products Dev Agarwalla has built and shipped as DevShipIt, each with a case study: JantaHR, RentWise, linkedin-mcp and ISP Evidence, with their stack, status and links."
+      "description": "Case studies of the products Dev Agarwalla has shipped as DevShipIt: JantaHR, RentWise, Indian Option MCP, linkedin-mcp and ISP Evidence, with stack and links."
     },
     {
       "path": "/services/",
@@ -263,9 +279,14 @@
       "description": "Case study: RentWise, a Bangalore rental platform built with Next.js, TypeScript, PostgreSQL, Redis and Socket.io."
     },
     {
+      "path": "/work/indian-option-mcp/",
+      "title": "Indian Option MCP case study: NSE options MCP server | DevShipIt",
+      "description": "Case study: Indian Option MCP, a free, open-source MCP server that puts live NSE option chains, Greeks, 34 strategies and IV analysis inside AI assistants."
+    },
+    {
       "path": "/work/linkedin-mcp/",
       "title": "linkedin-mcp case study: LinkedIn MCP server | DevShipIt",
-      "description": "Case study: linkedin-mcp, a 36-tool LinkedIn integration for AI assistants, published on npm as linkedin-mcp-tools."
+      "description": "Case study: linkedin-mcp, a 24-tool LinkedIn integration for AI assistants with a built-in safety layer, open source and published on npm as linkedin-mcp-tools."
     },
     {
       "path": "/work/isp-evidence/",

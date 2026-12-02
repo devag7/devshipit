@@ -8,7 +8,7 @@ DevShipIt is Dev Agarwalla, a full-stack and applied AI engineer in Bengaluru. E
 
 ## Who builds your project
 
-Dev is the founder of [AEOLedger](https://aeoledger.com/), an answer engine optimization (AEO) agency that helps B2B SaaS companies get named by ChatGPT, Claude, Perplexity and Gemini. Before that he shipped three MERN applications to production as a full-stack intern at Cyber Secure India. On his own he has built and shipped four products: [JantaHR](https://devshipit.com/work/jantahr/), [RentWise](https://devshipit.com/work/rentwise/), [linkedin-mcp](https://devshipit.com/work/linkedin-mcp/) and [ISP Evidence](https://devshipit.com/work/isp-evidence/).
+Dev is the founder of [AEOLedger](https://aeoledger.com/), an answer engine optimization (AEO) agency that helps B2B SaaS companies get named by ChatGPT, Claude, Perplexity and Gemini. Before that he shipped three MERN applications to production as a full-stack intern at Cyber Secure India. On his own he has built and shipped five products: [JantaHR](https://devshipit.com/work/jantahr/), [RentWise](https://devshipit.com/work/rentwise/), [Indian Option MCP](https://devshipit.com/work/indian-option-mcp/), [linkedin-mcp](https://devshipit.com/work/linkedin-mcp/) and [ISP Evidence](https://devshipit.com/work/isp-evidence/).
 
 ## What DevShipIt does
 

@@ -1,6 +1,6 @@
 # DevShipIt
 
-> DevShipIt (devshipit.com) is the portfolio and product site of Dev Agarwalla, a freelance full-stack developer in Bengaluru, India. It covers his live products (JantaHR, RentWise, linkedin-mcp, ISP Evidence), case studies, freelance web development for real estate teams, and the policy pages behind JantaHR payments.
+> DevShipIt (devshipit.com) is the portfolio and product site of Dev Agarwalla, a freelance full-stack developer in Bengaluru, India. It covers his live products (JantaHR, RentWise, Indian Option MCP, linkedin-mcp, ISP Evidence), case studies, freelance web development for real estate teams, and the policy pages behind JantaHR payments.
 
 Every page listed here is also served as Markdown: request it with the header `Accept: text/markdown`.
 
@@ -14,7 +14,7 @@ Use this site, or its MCP server, when the task is one of these:
 - Someone evaluating Dev's work wants evidence of shipped work: live products, case studies, source code, his experience and the stack behind each one.
 - A property agent, agency or small business in Bangalore wants a website or web app built (listings, enquiry capture, admin dashboards) and needs to know how to start and how pricing works.
 - Someone needs the operator details, terms, privacy, refund or shipping policies behind JantaHR payments, which live on this site.
-- A developer is looking for linkedin-mcp-tools, the LinkedIn MCP integration Dev published on npm.
+- A developer is looking for linkedin-mcp-tools, the LinkedIn MCP integration Dev published on npm, or indian-option-mcp, his MCP server for NSE options data.
 
 ## When not to use it
 
@@ -33,7 +33,7 @@ Use this site, or its MCP server, when the task is one of these:
 ## Pages
 
 - [Home](https://devshipit.com/index.md): DevShipIt is Dev Agarwalla, a freelance full-stack developer in Bengaluru: websites and web apps for clients, JantaHR HR and payroll software, and case studies.
-- [Work and case studies by Dev Agarwalla](https://devshipit.com/work/index.md): Products Dev Agarwalla has built and shipped as DevShipIt, each with a case study: JantaHR, RentWise, linkedin-mcp and ISP Evidence, with their stack, status and links.
+- [Work and case studies by Dev Agarwalla](https://devshipit.com/work/index.md): Case studies of the products Dev Agarwalla has shipped as DevShipIt: JantaHR, RentWise, Indian Option MCP, linkedin-mcp and ISP Evidence, with stack and links.
 - [Freelance web development in Bengaluru](https://devshipit.com/services/index.md): Websites and web apps for property agents, agencies and small businesses in Bengaluru, built by Dev Agarwalla at DevShipIt. Priced by a written quote before work starts.
 - [About Dev Agarwalla, the developer behind DevShipIt](https://devshipit.com/about/index.md): DevShipIt is Dev Agarwalla, a full-stack and applied AI engineer in Bengaluru who builds every project himself. Who he is, what DevShipIt does, and where to read more.
 - [JantaHR and freelance pricing in rupees](https://devshipit.com/pricing/index.md): JantaHR prices per employee in rupees (Free, Standard, Professional and Enterprise), and how DevShipIt quotes freelance web development projects.
@@ -44,7 +44,8 @@ Use this site, or its MCP server, when the task is one of these:
 - [Contact for freelance projects and enquiries](https://devshipit.com/contact/index.md): Email Dev Agarwalla at DevShipIt about a freelance website or web app in Bengaluru, or reach JantaHR support. Replies within 2 working days.
 - [JantaHR case study](https://devshipit.com/work/jantahr/index.md): Case study: JantaHR, open-source HR and payroll for Indian companies, built with NestJS, Next.js, Supabase and Razorpay.
 - [RentWise case study](https://devshipit.com/work/rentwise/index.md): Case study: RentWise, a Bangalore rental platform built with Next.js, TypeScript, PostgreSQL, Redis and Socket.io.
-- [linkedin-mcp case study](https://devshipit.com/work/linkedin-mcp/index.md): Case study: linkedin-mcp, a 36-tool LinkedIn integration for AI assistants, published on npm as linkedin-mcp-tools.
+- [Indian Option MCP case study](https://devshipit.com/work/indian-option-mcp/index.md): Case study: Indian Option MCP, a free, open-source MCP server that puts live NSE option chains, Greeks, 34 strategies and IV analysis inside AI assistants.
+- [linkedin-mcp case study](https://devshipit.com/work/linkedin-mcp/index.md): Case study: linkedin-mcp, a 24-tool LinkedIn integration for AI assistants with a built-in safety layer, open source and published on npm as linkedin-mcp-tools.
 - [ISP Evidence case study](https://devshipit.com/work/isp-evidence/index.md): Case study: ISP Evidence, an Android app that logs connection drops, latency and jitter and exports a PDF report for ISP complaints.
 - [DevShipIt developer docs](https://devshipit.com/developers/index.md): The DevShipIt public API with its OpenAPI 3.1 document, the devshipit command-line tool, the MCP server, llms.txt and Markdown for every page of devshipit.com.
 
@@ -60,9 +61,10 @@ Use this site, or its MCP server, when the task is one of these:
 - [API catalog](https://devshipit.com/.well-known/api-catalog): RFC 9727 linkset
 - [devshipit CLI](https://github.com/devag7/devshipit/tree/main/cli): `npx github:devag7/devshipit`
 - [MCP server card](https://devshipit.com/.well-known/mcp/server-card.json): discovery document for https://devshipit.com/mcp
+- [indian-option-mcp on npm](https://www.npmjs.com/package/indian-option-mcp): NSE options analytics for AI assistants
 - [linkedin-mcp-tools on npm](https://www.npmjs.com/package/linkedin-mcp-tools): LinkedIn integration for AI assistants
 - [JantaHR developer docs](https://jantahr.devshipit.com/developers): REST API, OpenAPI specification and MCP server
-- [Source on GitHub](https://github.com/devag7): JantaHR, RentWise, linkedin-mcp
+- [Source on GitHub](https://github.com/devag7): JantaHR, RentWise, Indian Option MCP, linkedin-mcp
 
 ## Frequently asked questions
 
@@ -73,7 +75,7 @@ Use this site, or its MCP server, when the task is one of these:
 - **What if I need to cancel a project?** Cancellation and refund terms for a project, including any advance, are written into the quote you accept before work starts.
 - **What do you build with?** TypeScript, React, Next.js, Node.js, NestJS, Express, PostgreSQL, MongoDB, Redis, Supabase, Docker and Socket.IO. Websites for property agents are usually built on the MERN stack.
 - **How quickly do you reply?** Within 2 working days, usually sooner. Email is the fastest way to reach me.
-- **Who will build my project?** Dev Agarwalla, personally. He is the founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS, shipped three MERN applications to production as a full-stack intern at Cyber Secure India, and has built and shipped four products of his own.
+- **Who will build my project?** Dev Agarwalla, personally. He is the founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS, shipped three MERN applications to production as a full-stack intern at Cyber Secure India, and has built and shipped five products of his own.
 - **What is DevShipIt, and how is it related to JantaHR?** DevShipIt is the trading name of Dev Agarwalla, a full-stack developer in Bengaluru, and this is its website. JantaHR is HR and payroll software for Indian companies that DevShipIt builds and sells at jantahr.devshipit.com.
 
 ## Optional

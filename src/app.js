@@ -150,7 +150,7 @@ export function publicMcpServer(env, origin) {
       },
       {
         name: "list_projects", title: "Products and case studies",
-        description: "Lists Dev's products (JantaHR, RentWise, linkedin-mcp, ISP Evidence) with their status, a one-line summary and links to the live product, source code and case study.",
+        description: "Lists Dev's products (JantaHR, RentWise, Indian Option MCP, linkedin-mcp, ISP Evidence) with their status, a one-line summary and links to the live product, source code and case study.",
         inputSchema: { type: "object", properties: {}, additionalProperties: false },
         call: async () => (await siteData(env, origin)).projects,
       },
