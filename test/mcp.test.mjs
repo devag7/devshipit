@@ -45,7 +45,7 @@ test("tools/call returns real site content", async () => {
   assert.equal(profile.result.isError, false);
   assert.equal(profile.result.structuredContent.name, "Dev Agarwalla");
   const projects = await call(5, "tools/call", { name: "list_projects", arguments: {} });
-  assert.deepEqual(projects.result.structuredContent.items.map((p) => p.name), ["JantaHR", "RentWise", "linkedin-mcp", "ISP Evidence"]);
+  assert.deepEqual(projects.result.structuredContent.items.map((p) => p.name), ["JantaHR", "RentWise", "Indian Option MCP", "linkedin-mcp", "ISP Evidence"]);
   const page = await call(6, "tools/call", { name: "get_page", arguments: { path: "/work/rentwise" } });
   assert.equal(page.result.isError, false);
   assert.match(page.result.content[0].text, /^# RentWise/);

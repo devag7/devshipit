@@ -103,7 +103,7 @@ def parse(path):
 # ---------- shared chrome ----------
 NAV = [("Work", "/work/", "work"), ("Services", "/services/", "services"), ("About", "/about/", "about"), ("Pricing", "/pricing/", "pricing")]
 MENU = [("Work", "/work/"), ("Services", "/services/"), ("About", "/about/"), ("Pricing", "/pricing/"), ("Developers", "/developers/"), ("Contact", "/contact/")]
-LASTMOD = "2026-10-18"
+LASTMOD = "2026-12-03"
 INDEXNOW_KEY = "65e5a2c9e4e9ca153a417f71ef59cc9d"
 
 
@@ -245,6 +245,7 @@ def footer(extra_js=""):
         <li><a href="/work/">All work</a></li>
         <li><a href="/work/jantahr/">JantaHR</a></li>
         <li><a href="/work/rentwise/">RentWise</a></li>
+        <li><a href="/work/indian-option-mcp/">Indian Option MCP</a></li>
         <li><a href="/work/linkedin-mcp/">linkedin-mcp</a></li>
         <li><a href="/work/isp-evidence/">ISP Evidence</a></li>
       </ul></div>
@@ -296,8 +297,8 @@ GITHUB = "https://github.com/devag7"
 
 PERSON_NODE = {
     "@type": "Person", "@id": DEV_ID, "name": "Dev Agarwalla", "alternateName": ["devag7", "DevAgarwalla"], "url": ME + "/",
-    "disambiguatingDescription": "Software engineer in Bengaluru, India, known as devag7 on GitHub; founder of AEOLedger (answer engine optimization) and DevShipIt, builder of JantaHR and linkedin-mcp. Spelled Agarwalla, not Agarwal.",
-    "description": "Founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS (aeoledger.com). Full-stack and applied AI engineer in Bengaluru, India. Builds and ships products under the name DevShipIt: JantaHR (HR and payroll software for Indian companies), RentWise (a rental platform for Bangalore), linkedin-mcp (a LinkedIn integration for AI assistants) and ISP Evidence (an Android app), and takes freelance web development projects.",
+    "disambiguatingDescription": "Software engineer in Bengaluru, India, known as devag7 on GitHub; founder of AEOLedger (answer engine optimization) and DevShipIt, builder of JantaHR, Indian Option MCP and linkedin-mcp. Spelled Agarwalla, not Agarwal.",
+    "description": "Founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS (aeoledger.com). Full-stack and applied AI engineer in Bengaluru, India. Builds and ships products under the name DevShipIt: JantaHR (HR and payroll software for Indian companies), RentWise (fair-rent checks for Bangalore), Indian Option MCP (NSE options analytics for AI assistants), linkedin-mcp (a LinkedIn integration for AI assistants) and ISP Evidence (an Android app), and takes freelance web development projects.",
     "jobTitle": "Founder, AEOLedger",
     "worksFor": {"@type": "Organization", "@id": "https://aeoledger.com/#org", "name": "AEOLedger", "url": "https://aeoledger.com/"},
     "affiliation": {"@type": "CollegeOrUniversity", "name": "BITS Pilani"},
@@ -305,7 +306,7 @@ PERSON_NODE = {
     "address": {"@type": "PostalAddress", "addressLocality": "Bengaluru", "addressRegion": "Karnataka", "addressCountry": "IN"},
     "email": "mailto:" + HELLO, "image": SITE + "/icon-512.png",
     "brand": {"@id": BIZ_ID},
-    "sameAs": [ME + "/", GITHUB, LINKEDIN, "https://x.com/DevAgarwalla", "https://www.npmjs.com/package/linkedin-mcp-tools", "https://aeoledger.com/about/"],
+    "sameAs": [ME + "/", GITHUB, LINKEDIN, "https://x.com/DevAgarwalla", "https://www.npmjs.com/~devag7", "https://www.npmjs.com/package/linkedin-mcp-tools", "https://www.npmjs.com/package/indian-option-mcp", "https://dev.to/devag7", "https://glama.ai/mcp/servers/@devag7", "https://cal.com/dev-ag", "https://aeoledger.com/about/"],
 }
 BUSINESS_NODE = {
     "@type": "ProfessionalService", "@id": BIZ_ID, "name": "DevShipIt", "alternateName": "DevShipIt by Dev Agarwalla",
@@ -349,8 +350,8 @@ ROWS = [
     ("Android apps and AI tools", "Background apps that export reports, and MCP servers that connect AI assistants to your tools.", "Android app or AI tool"),
 ]
 STATS = [  # (value, suffix, label); every figure is on a case study or the LinkedIn profile
-    ("4", "", "Products designed, built and shipped solo"),
-    ("36", "", "Tools in the linkedin-mcp server, published on npm"),
+    ("5", "", "Products designed, built and shipped solo"),
+    ("57", "", "Tools across two open-source MCP servers on npm"),
     ("3", "", "MERN apps taken to production as a full-stack intern"),
     ("15", "k+", "People following my engineering posts on LinkedIn"),
 ]
@@ -365,7 +366,7 @@ FAQ = {
     "cancel": ("What if I need to cancel a project?", "Cancellation and refund terms for a project, including any advance, are written into the quote you accept before work starts.", ("Cancellation and refund policy", "/refunds/")),
     "stack": ("What do you build with?", "TypeScript, React, Next.js, Node.js, NestJS, Express, PostgreSQL, MongoDB, Redis, Supabase, Docker and Socket.IO. Websites for property agents are usually built on the MERN stack.", None),
     "reply": ("How quickly do you reply?", "Within 2 working days, usually sooner. Email is the fastest way to reach me.", ("Contact", "/contact/")),
-    "who": ("Who will build my project?", "Dev Agarwalla, personally. He is the founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS, shipped three MERN applications to production as a full-stack intern at Cyber Secure India, and has built and shipped four products of his own.", ("About Dev", "/about/")),
+    "who": ("Who will build my project?", "Dev Agarwalla, personally. He is the founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS, shipped three MERN applications to production as a full-stack intern at Cyber Secure India, and has built and shipped five products of his own.", ("About Dev", "/about/")),
     "brand": ("What is DevShipIt, and how is it related to JantaHR?", "DevShipIt is the trading name of Dev Agarwalla, a full-stack developer in Bengaluru, and this is its website. JantaHR is HR and payroll software for Indian companies that DevShipIt builds and sells at jantahr.devshipit.com.", ("JantaHR case study", "/work/jantahr/")),
 }
 HOME_FAQ = [FAQ[k] for k in ("brand", "who", "cost", "own", "time")]
@@ -475,7 +476,7 @@ def home():
         <div>
           <p class="status">Live</p>
           <h3>RentWise</h3>
-          <p>A rental platform for Bangalore with automated listing collection, real-time updates, map search and role-based access.</p>
+          <p>Is your Bangalore rent fair? RentWise prices every listing against the median of real comparable listings, with a rent index, area pages and alerts.</p>
           <ul class="tags"><li class="tag">Next.js</li><li class="tag">TypeScript</li><li class="tag">PostgreSQL</li><li class="tag">Socket.io</li></ul>
         </div>
       </a>
@@ -485,18 +486,18 @@ def home():
         <div>
           <p class="status">On npm</p>
           <h3>linkedin-mcp</h3>
-          <p>A 36-tool LinkedIn integration for AI assistants, with caching, rate limiting and retries.</p>
+          <p>A 24-tool LinkedIn integration for AI assistants, with a built-in safety layer and gated writes.</p>
           <ul class="tags"><li class="tag">Node.js</li><li class="tag">MCP</li><li class="tag">npm</li></ul>
         </div>
       </a>
-      <a class="wcard rv d2" href="/work/isp-evidence/">
-        <div class="art art-isp" aria-hidden="true"></div>{brand("android", cls="ghost", hidden=True)}<span class="spot" aria-hidden="true"></span>
-        <div class="top"><div class="marks">{brand("android", hidden=True)}{brand("googleplay", hidden=True)}</div><span class="arrow-badge" aria-hidden="true">{phos("arrow-up-right")}</span></div>
+      <a class="wcard rv d2" href="/work/indian-option-mcp/">
+        <div class="art art-opt" aria-hidden="true"></div>{brand("typescript", cls="ghost", hidden=True)}<span class="spot" aria-hidden="true"></span>
+        <div class="top"><div class="marks">{brand("typescript", hidden=True)}{brand("npm", hidden=True)}</div><span class="arrow-badge" aria-hidden="true">{phos("arrow-up-right")}</span></div>
         <div>
-          <p class="status">In testing</p>
-          <h3>ISP Evidence</h3>
-          <p>An Android app that logs connection drops, latency and jitter, then exports a PDF report you can attach to an ISP complaint.</p>
-          <ul class="tags"><li class="tag">Android</li><li class="tag">Google Play</li></ul>
+          <p class="status">On npm</p>
+          <h3>Indian Option MCP</h3>
+          <p>Live NSE option chains, Greeks, 34 strategies and IV analysis inside any AI assistant. Free and open source.</p>
+          <ul class="tags"><li class="tag">TypeScript</li><li class="tag">MCP</li><li class="tag">npm</li></ul>
         </div>
       </a>
     </div>
@@ -589,6 +590,7 @@ GALLERY = f"""<div class="gallery">
 CASE_TITLES = {
     "jantahr": "JantaHR case study: Indian HR and payroll SaaS | DevShipIt",
     "rentwise": "RentWise case study: Bangalore rental platform | DevShipIt",
+    "indian-option-mcp": "Indian Option MCP case study: NSE options MCP server | DevShipIt",
     "linkedin-mcp": "linkedin-mcp case study: LinkedIn MCP server | DevShipIt",
     "isp-evidence": "ISP Evidence case study: Android network logger | DevShipIt",
 }
@@ -615,7 +617,7 @@ def project_node(slug):
                 ]}
     if slug == "rentwise":
         return {"@type": "WebApplication", **base, "applicationCategory": "LifestyleApplication", "operatingSystem": "Web"}
-    if slug == "linkedin-mcp":
+    if slug in ("linkedin-mcp", "indian-option-mcp"):
         return {"@type": "SoftwareApplication", **base, "url": p["url"], "applicationCategory": "DeveloperApplication",
                 "operatingSystem": "Node.js", "isAccessibleForFree": True}
     return {"@type": "MobileApplication", **base, "applicationCategory": "UtilitiesApplication", "operatingSystem": "Android"}
@@ -670,7 +672,7 @@ API_ERRORS = [
 API_ENDPOINTS = [
     ("/api/v1/", "getApiIndex", "API name, version and every endpoint"),
     ("/api/v1/profile", "getProfile", "Who Dev is, his experience and stack"),
-    ("/api/v1/projects", "listProjects", "JantaHR, RentWise, linkedin-mcp and ISP Evidence"),
+    ("/api/v1/projects", "listProjects", "JantaHR, RentWise, Indian Option MCP, linkedin-mcp and ISP Evidence"),
     ("/api/v1/projects/{slug}", "getProject", "One project, for example jantahr"),
     ("/api/v1/services", "listServices", "Freelance services"),
     ("/api/v1/faq", "listFaq", "Frequently asked questions with answers"),
@@ -711,7 +713,7 @@ def developers():
 <p>To use it as tools for a model with function calling, load the OpenAPI document: each <code>operationId</code> becomes a function name and its description says when to call it.</p>
 <h2 id="errors">Errors</h2>
 <p>Every error is RFC 9457 problem details, sent as <code>application/problem+json</code>, with three extra members: <code>code</code> (stable and machine-readable), <code>hint</code> (what to do next) and <code>docs</code>. Errors never repeat the request path or parameters back. The <code>type</code> URI of each error opens its row below. Clients that ask for JSON also get problem details for a missing page or file anywhere on the site.</p>
-<p><code>{{"type": "https://devshipit.com/developers/#error-project_not_found", "title": "Project not found", "status": 404, "detail": "There is no project with that slug. Valid slugs: jantahr, rentwise, linkedin-mcp, isp-evidence.", "code": "project_not_found", "hint": "Call GET /api/v1/projects for the valid slugs.", "docs": "https://devshipit.com/developers/"}}</code></p>
+<p><code>{{"type": "https://devshipit.com/developers/#error-project_not_found", "title": "Project not found", "status": 404, "detail": "There is no project with that slug. Valid slugs: jantahr, rentwise, indian-option-mcp, linkedin-mcp, isp-evidence.", "code": "project_not_found", "hint": "Call GET /api/v1/projects for the valid slugs.", "docs": "https://devshipit.com/developers/"}}</code></p>
 <div class="table-wrap"><table><thead><tr><th>code</th><th>Status</th><th>Meaning</th><th>What to do</th></tr></thead><tbody>{errs}</tbody></table></div>
 <h2 id="cli">Command-line tool</h2>
 <p>The <code>devshipit</code> CLI reads the API from a terminal. It needs Node.js 20 or newer and has no dependencies.</p>
@@ -727,7 +729,7 @@ def developers():
 <p>A public, read-only Model Context Protocol server runs at <code>https://devshipit.com/mcp</code> over Streamable HTTP. It needs no sign-in and does not store anything you send.</p>
 <ul>
 <li><code>get_profile</code>: who Dev is, where he works, his experience and stack</li>
-<li><code>list_projects</code>: JantaHR, RentWise, linkedin-mcp and ISP Evidence with their status and links</li>
+<li><code>list_projects</code>: JantaHR, RentWise, Indian Option MCP, linkedin-mcp and ISP Evidence with their status and links</li>
 <li><code>list_services</code> and <code>get_faq</code>: freelance services and answers to common questions</li>
 <li><code>list_pages</code> and <code>get_page</code>: every public page as Markdown</li>
 <li><code>get_contact</code>: which email address to use for freelance work, general enquiries or JantaHR</li>
@@ -740,9 +742,10 @@ def developers():
 <p><a href="/llms.txt">/llms.txt</a> describes the site, says when an agent should use it and lists every page. <a href="/llms-full.txt">/llms-full.txt</a> holds the full text of every page in one file.</p>
 <h2 id="tools">Published developer tools</h2>
 <ul>
-<li><a href="https://www.npmjs.com/package/linkedin-mcp-tools" rel="noopener">linkedin-mcp-tools</a> on npm: a 36-tool LinkedIn integration for AI assistants, with caching, rate limiting and retries. <a href="/work/linkedin-mcp/">linkedin-mcp case study</a>.</li>
+<li><a href="https://www.npmjs.com/package/indian-option-mcp" rel="noopener">indian-option-mcp</a> on npm: live NSE option chains, Greeks, 34 strategies and IV analysis for AI assistants. <a href="/work/indian-option-mcp/">Indian Option MCP case study</a>.</li>
+<li><a href="https://www.npmjs.com/package/linkedin-mcp-tools" rel="noopener">linkedin-mcp-tools</a> on npm: a 24-tool LinkedIn integration for AI assistants, with a built-in safety layer. <a href="/work/linkedin-mcp/">linkedin-mcp case study</a>.</li>
 <li><a href="https://jantahr.devshipit.com/developers" rel="noopener">JantaHR developer docs</a>: the REST API with its <a href="https://jantahr.devshipit.com/openapi.json" rel="noopener">OpenAPI specification</a>, and JantaHR's own MCP server for plans, pages and contact details.</li>
-<li><a href="https://github.com/devag7" rel="noopener">github.com/devag7</a>: source for JantaHR, RentWise, linkedin-mcp and this site.</li>
+<li><a href="https://github.com/devag7" rel="noopener">github.com/devag7</a>: source for JantaHR, RentWise, Indian Option MCP, linkedin-mcp and this site.</li>
 </ul>
 <h2 id="questions">Questions</h2>
 <p>Email <a href="mailto:{HELLO}">{HELLO}</a>.</p>
@@ -775,7 +778,7 @@ def about():
 <section class="doc">
   <div class="wrap"><div class="doc-in"><div class="prose">
 <h2>Who builds your project</h2>
-<p>Dev is the founder of <a href="https://aeoledger.com/">AEOLedger</a>, an answer engine optimization (AEO) agency that helps B2B SaaS companies get named by ChatGPT, Claude, Perplexity and Gemini. Before that he shipped three MERN applications to production as a full-stack intern at Cyber Secure India. On his own he has built and shipped four products: <a href="/work/jantahr/">JantaHR</a>, <a href="/work/rentwise/">RentWise</a>, <a href="/work/linkedin-mcp/">linkedin-mcp</a> and <a href="/work/isp-evidence/">ISP Evidence</a>.</p>
+<p>Dev is the founder of <a href="https://aeoledger.com/">AEOLedger</a>, an answer engine optimization (AEO) agency that helps B2B SaaS companies get named by ChatGPT, Claude, Perplexity and Gemini. Before that he shipped three MERN applications to production as a full-stack intern at Cyber Secure India. On his own he has built and shipped five products: <a href="/work/jantahr/">JantaHR</a>, <a href="/work/rentwise/">RentWise</a>, <a href="/work/indian-option-mcp/">Indian Option MCP</a>, <a href="/work/linkedin-mcp/">linkedin-mcp</a> and <a href="/work/isp-evidence/">ISP Evidence</a>.</p>
 <h2>What DevShipIt does</h2>
 <ul>
 <li><strong>Freelance:</strong> {AGENT_PROFILE["freelance"]}. Every project is priced by a written quote before work starts. See <a href="/services/">freelance services</a>.</li>
@@ -847,6 +850,7 @@ def services_page():
 WORK_CARDS = {
     "jantahr": ("art-jhr", "nestjs", ["nestjs", "nextdotjs"], ["NestJS", "Next.js", "PostgreSQL", "Supabase"]),
     "rentwise": ("art-rent", "mapbox", ["nextdotjs", "postgresql"], ["Next.js", "TypeScript", "PostgreSQL", "Socket.io"]),
+    "indian-option-mcp": ("art-opt", "typescript", ["typescript", "npm"], ["TypeScript", "MCP", "npm"]),
     "linkedin-mcp": ("art-mcp", "nodedotjs", ["nodedotjs", "npm"], ["Node.js", "MCP", "npm"]),
     "isp-evidence": ("art-isp", "android", ["android", "googleplay"], ["Android", "Google Play"]),
 }
@@ -860,7 +864,7 @@ def work_page():
     page = {"@type": "CollectionPage", "@id": SITE + path + "#page", "url": SITE + path, "name": "Work and case studies",
             "mainEntity": {"@id": items["@id"]}, "isPartOf": {"@id": SITE_ID}, "author": {"@id": DEV_ID}, "breadcrumb": {"@id": crumb["@id"]}, "dateModified": LASTMOD}
     h = head("Work and case studies by Dev Agarwalla | DevShipIt",
-             "Products Dev Agarwalla has built and shipped as DevShipIt, each with a case study: JantaHR, RentWise, linkedin-mcp and ISP Evidence, with their stack, status and links.",
+             "Case studies of the products Dev Agarwalla has shipped as DevShipIt: JantaHR, RentWise, Indian Option MCP, linkedin-mcp and ISP Evidence, with stack and links.",
              path, ld=[crumb, page, items], extra='<link rel="stylesheet" href="/assets/home.css">\n')
     b = gnav("work")
     cards = []
@@ -1010,7 +1014,7 @@ def home_md(desc):
     for p in AGENT_PROJECTS:
         links = [f"[Case study]({p['case_study']})"]
         if p.get("url"):
-            links.insert(0, f"[{'Open' if p['name'] != 'linkedin-mcp' else 'npm package'}]({p['url']})")
+            links.insert(0, f"[{'npm package' if 'npmjs.com' in p['url'] else 'Open'}]({p['url']})")
         if p.get("source"):
             links.append(f"[Source]({p['source']})")
         lines += [f"### {p['name']} ({p['status']})", "", p["summary"], "", " | ".join(links), ""]
@@ -1082,8 +1086,9 @@ EXPERIENCE = [
 AGENT_PROFILE["experience"] = EXPERIENCE
 AGENT_PROJECTS = [
     {"slug": "jantahr", "name": "JantaHR", "status": "Live", "stack": ["NestJS", "Prisma", "PostgreSQL", "Next.js", "Supabase", "Vercel", "Razorpay", "Expo"], "summary": "HR and payroll software for Indian companies: PF, ESI, professional tax, LWF and TDS every month, filing-ready files and a compliance calendar. Open source under AGPL-3.0.", "url": "https://jantahr.devshipit.com", "case_study": SITE + "/work/jantahr/", "source": "https://github.com/devag7/jantahr"},
-    {"slug": "rentwise", "name": "RentWise", "status": "Live", "stack": ["Next.js", "TypeScript", "PostgreSQL", "Redis", "Socket.io", "Docker", "Playwright", "Mapbox GL JS", "Supabase"], "summary": "A rental platform for Bangalore with automated listing collection, real-time updates, map search and role-based access.", "case_study": SITE + "/work/rentwise/", "source": "https://github.com/devag7/rentwise"},
-    {"slug": "linkedin-mcp", "name": "linkedin-mcp", "status": "On npm", "stack": ["Node.js", "MCP"], "summary": "A 36-tool LinkedIn integration for AI assistants, with caching, rate limiting and retries.", "url": "https://www.npmjs.com/package/linkedin-mcp-tools", "case_study": SITE + "/work/linkedin-mcp/"},
+    {"slug": "rentwise", "name": "RentWise", "status": "Live", "stack": ["Next.js", "TypeScript", "PostgreSQL", "Redis", "Socket.io", "Docker", "Playwright", "Mapbox GL JS", "Supabase"], "summary": "Is your Bangalore rent fair? RentWise prices every listing against the median of real comparable listings, with a rent index, area pages and alerts.", "url": "https://rentwise.devshipit.com", "case_study": SITE + "/work/rentwise/", "source": "https://github.com/devag7/rentwise"},
+    {"slug": "indian-option-mcp", "name": "Indian Option MCP", "status": "On npm", "stack": ["TypeScript", "Node.js", "MCP"], "summary": "A free, open-source MCP server for Indian options (NSE F&O): live option chains, Greeks, 34 strategies, open interest, max pain and IV against realised volatility, inside any AI assistant.", "url": "https://www.npmjs.com/package/indian-option-mcp", "case_study": SITE + "/work/indian-option-mcp/", "source": "https://github.com/devag7/Indian-Option-MCP"},
+    {"slug": "linkedin-mcp", "name": "linkedin-mcp", "status": "On npm", "stack": ["TypeScript", "Node.js", "MCP"], "summary": "A 24-tool LinkedIn integration for AI assistants, with a built-in safety layer and gated writes.", "url": "https://www.npmjs.com/package/linkedin-mcp-tools", "case_study": SITE + "/work/linkedin-mcp/", "source": "https://github.com/devag7/linkedin-mcp"},
     {"slug": "isp-evidence", "name": "ISP Evidence", "status": "In testing", "stack": ["Android"], "summary": "An Android app that logs connection drops, latency and jitter, then exports a PDF report you can attach to an ISP complaint.", "case_study": SITE + "/work/isp-evidence/"},
 ]
 AGENT_CONTACT = {
@@ -1101,7 +1106,7 @@ Use this site, or its MCP server, when the task is one of these:
 - Someone evaluating Dev's work wants evidence of shipped work: live products, case studies, source code, his experience and the stack behind each one.
 - A property agent, agency or small business in Bangalore wants a website or web app built (listings, enquiry capture, admin dashboards) and needs to know how to start and how pricing works.
 - Someone needs the operator details, terms, privacy, refund or shipping policies behind JantaHR payments, which live on this site.
-- A developer is looking for linkedin-mcp-tools, the LinkedIn MCP integration Dev published on npm.
+- A developer is looking for linkedin-mcp-tools, the LinkedIn MCP integration Dev published on npm, or indian-option-mcp, his MCP server for NSE options data.
 
 ## When not to use it
 
@@ -1128,7 +1133,7 @@ def agents_pass():
     llms = (
         "# DevShipIt\n\n"
         "> DevShipIt (devshipit.com) is the portfolio and product site of Dev Agarwalla, a freelance full-stack developer in Bengaluru, India. "
-        "It covers his live products (JantaHR, RentWise, linkedin-mcp, ISP Evidence), case studies, freelance web development for real estate teams, "
+        "It covers his live products (JantaHR, RentWise, Indian Option MCP, linkedin-mcp, ISP Evidence), case studies, freelance web development for real estate teams, "
         "and the policy pages behind JantaHR payments.\n\n"
         "Every page listed here is also served as Markdown: request it with the header `Accept: text/markdown`.\n\n"
         "About the name: Dev Agarwalla is spelled with a double L and a final A, and is devag7 on GitHub. "
@@ -1144,9 +1149,10 @@ def agents_pass():
         f"- [API catalog]({SITE}/.well-known/api-catalog): RFC 9727 linkset\n"
         "- [devshipit CLI](https://github.com/devag7/devshipit/tree/main/cli): `npx github:devag7/devshipit`\n"
         f"- [MCP server card]({SITE}/.well-known/mcp/server-card.json): discovery document for https://devshipit.com/mcp\n"
+        "- [indian-option-mcp on npm](https://www.npmjs.com/package/indian-option-mcp): NSE options analytics for AI assistants\n"
         "- [linkedin-mcp-tools on npm](https://www.npmjs.com/package/linkedin-mcp-tools): LinkedIn integration for AI assistants\n"
         "- [JantaHR developer docs](https://jantahr.devshipit.com/developers): REST API, OpenAPI specification and MCP server\n"
-        "- [Source on GitHub](https://github.com/devag7): JantaHR, RentWise, linkedin-mcp\n\n"
+        "- [Source on GitHub](https://github.com/devag7): JantaHR, RentWise, Indian Option MCP, linkedin-mcp\n\n"
         "## Frequently asked questions\n\n"
         + "\n".join(f"- **{q}** {a}" for q, a, _ in FAQ.values()) + "\n\n"
         "## Optional\n\n"
@@ -1235,6 +1241,7 @@ if __name__ == "__main__":
     doc_page("contact", "contact", extra_meta_row=("Projects and general", f'<a href="mailto:{HELLO}">{HELLO}</a>'))
     case_page("jantahr", GALLERY)
     case_page("rentwise")
+    case_page("indian-option-mcp")
     case_page("linkedin-mcp")
     case_page("isp-evidence")
     developers()

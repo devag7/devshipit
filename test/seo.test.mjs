@@ -77,7 +77,7 @@ test("homepage structured data: site name, business, person and FAQ that matches
 });
 
 test("case studies describe their product, JantaHR with real prices", async () => {
-  const types = { jantahr: "SoftwareApplication", rentwise: "WebApplication", "linkedin-mcp": "SoftwareApplication", "isp-evidence": "MobileApplication" };
+  const types = { jantahr: "SoftwareApplication", rentwise: "WebApplication", "indian-option-mcp": "SoftwareApplication", "linkedin-mcp": "SoftwareApplication", "isp-evidence": "MobileApplication" };
   for (const [slug, type] of Object.entries(types)) {
     const node = graphOf(await pub(`work/${slug}/index.html`)).find((n) => n["@id"] === `https://devshipit.com/work/${slug}/#product`);
     assert.equal(node["@type"], type, slug);
@@ -100,7 +100,7 @@ test("services and about pages carry Service, FAQPage and ProfilePage data", asy
   const a = graphOf(await pub("about/index.html"));
   assert.equal(a.find((n) => n["@type"] === "AboutPage").mainEntity["@id"], "https://me.devshipit.com/#person");
   const w = graphOf(await pub("work/index.html"));
-  assert.equal(w.find((n) => n["@type"] === "ItemList").itemListElement.length, 4);
+  assert.equal(w.find((n) => n["@type"] === "ItemList").itemListElement.length, 5);
 });
 
 test("every internal link and asset reference resolves", async () => {

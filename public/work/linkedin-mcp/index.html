@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>linkedin-mcp case study: LinkedIn MCP server | DevShipIt</title>
-<meta name="description" content="Case study: linkedin-mcp, a 36-tool LinkedIn integration for AI assistants, published on npm as linkedin-mcp-tools.">
+<meta name="description" content="Case study: linkedin-mcp, a 24-tool LinkedIn integration for AI assistants with a built-in safety layer, open source and published on npm as linkedin-mcp-tools.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://devshipit.com/work/linkedin-mcp/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -19,14 +19,14 @@
 <meta property="og:site_name" content="DevShipIt">
 <meta property="og:locale" content="en_IN">
 <meta property="og:title" content="linkedin-mcp case study | DevShipIt">
-<meta property="og:description" content="Case study: linkedin-mcp, a 36-tool LinkedIn integration for AI assistants, published on npm as linkedin-mcp-tools.">
+<meta property="og:description" content="Case study: linkedin-mcp, a 24-tool LinkedIn integration for AI assistants with a built-in safety layer, open source and published on npm as linkedin-mcp-tools.">
 <meta property="og:url" content="https://devshipit.com/work/linkedin-mcp/">
 <meta property="og:image" content="https://devshipit.com/assets/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://devshipit.com/work/linkedin-mcp/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://devshipit.com/"},{"@type":"ListItem","position":2,"name":"Work","item":"https://devshipit.com/work/"},{"@type":"ListItem","position":3,"name":"linkedin-mcp","item":"https://devshipit.com/work/linkedin-mcp/"}]},{"@type":"SoftwareApplication","@id":"https://devshipit.com/work/linkedin-mcp/#product","name":"linkedin-mcp","description":"A 36-tool LinkedIn integration for AI assistants, with caching, rate limiting and retries.","author":{"@id":"https://me.devshipit.com/#person"},"publisher":{"@id":"https://devshipit.com/#business"},"mainEntityOfPage":"https://devshipit.com/work/linkedin-mcp/","url":"https://www.npmjs.com/package/linkedin-mcp-tools","applicationCategory":"DeveloperApplication","operatingSystem":"Node.js","isAccessibleForFree":true}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://devshipit.com/work/linkedin-mcp/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://devshipit.com/"},{"@type":"ListItem","position":2,"name":"Work","item":"https://devshipit.com/work/"},{"@type":"ListItem","position":3,"name":"linkedin-mcp","item":"https://devshipit.com/work/linkedin-mcp/"}]},{"@type":"SoftwareApplication","@id":"https://devshipit.com/work/linkedin-mcp/#product","name":"linkedin-mcp","description":"A 24-tool LinkedIn integration for AI assistants, with a built-in safety layer and gated writes.","author":{"@id":"https://me.devshipit.com/#person"},"publisher":{"@id":"https://devshipit.com/#business"},"mainEntityOfPage":"https://devshipit.com/work/linkedin-mcp/","sameAs":["https://github.com/devag7/linkedin-mcp"],"url":"https://www.npmjs.com/package/linkedin-mcp-tools","applicationCategory":"DeveloperApplication","operatingSystem":"Node.js","isAccessibleForFree":true}]}</script>
 <link rel="alternate" type="text/markdown" href="https://devshipit.com/work/linkedin-mcp/index.md" title="This page as Markdown">
 </head>
 <body>
@@ -42,24 +42,24 @@
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/work/">Work</a></li><li aria-current="page">linkedin-mcp</li></ol></nav>
     <h1>linkedin-mcp</h1>
-    <p class="lead">A Model Context Protocol server that lets AI assistants work with LinkedIn through 36 tools, with the caching, rate limiting and retries you need to run it for real.</p>
-    <div class="btns"><a class="btn" href="https://www.npmjs.com/package/linkedin-mcp-tools" rel="noopener">View on npm</a></div>
+    <p class="lead">A Model Context Protocol server that gives AI assistants structured LinkedIn data (profiles, people, jobs, companies, feed and inbox) through 24 tools, with a safety layer that keeps every call within conservative limits.</p>
+    <div class="btns"><a class="btn" href="https://github.com/devag7/linkedin-mcp" rel="noopener">Source on GitHub</a><a class="btn ghost" href="https://www.npmjs.com/package/linkedin-mcp-tools" rel="noopener">View on npm</a></div>
   </div>
 </section>
 <section class="doc">
   <div class="wrap">
-    <div class="card meta-card"><dl class="meta"><div><dt>Role</dt><dd>Design, development and publishing, solo</dd></div><div><dt>Built</dt><dd>June 2026</dd></div><div><dt>Status</dt><dd>Published on npm</dd></div><div><dt>Package</dt><dd>linkedin-mcp-tools</dd></div><div><dt>Stack</dt><dd>Node.js, MCP</dd></div></dl></div>
+    <div class="card meta-card"><dl class="meta"><div><dt>Role</dt><dd>Design, development and publishing, solo</dd></div><div><dt>Built</dt><dd>June 2026, version 4.4 in October 2026</dd></div><div><dt>Status</dt><dd>Published on npm, open source</dd></div><div><dt>Package</dt><dd>linkedin-mcp-tools</dd></div><div><dt>Stack</dt><dd>TypeScript, Node.js, MCP, Patchright</dd></div><div><dt>License</dt><dd>MIT</dd></div></dl></div>
     
     <div class="doc-in doc-prose"><div class="prose">
 <h2>The problem</h2>
-    <p>AI assistants are useful for job search and networking work, but they can only act on LinkedIn if something exposes it to them in a form they can call safely. I built that layer.</p>
+    <p>AI assistants are useful for job search, recruiting and networking work, but they can only act on LinkedIn if something exposes it to them in a form they can call safely. Plain API calls are blocked, and tools that click through the page are slow and fragile. I built that layer.</p>
     <h2>What I built</h2>
     <ul>
-      <li><strong>36 tools</strong> covering LinkedIn API operations, exposed through an MCP server.</li>
-      <li><strong>LRU caching</strong> so repeated lookups are fast and do not waste calls.</li>
-      <li><strong>Rate limiting</strong> to stay inside LinkedIn's limits instead of getting blocked.</li>
-      <li><strong>Retry logic</strong> so transient failures do not break a longer task.</li>
-      <li><strong>Published to npm</strong> as <code>linkedin-mcp-tools</code>, so it installs with one command.</li>
+      <li><strong>24 tools</strong> that return LinkedIn profiles, people, job and company search, feed and messaging as structured JSON.</li>
+      <li><strong>A real browser session</strong>: a persistent Chrome profile driven by Patchright, with requests made from the signed-in page instead of clicking through it.</li>
+      <li><strong>A safety layer on every call</strong>: a queue, pacing, daily budgets and a circuit breaker. Writes (connect, message, post, react, comment) are off by default and need a preview token and an explicit confirmation.</li>
+      <li><strong>Job search helpers</strong>: a local application tracker with CSV export, a follow-up queue, interview practice and draft resume bullets built only from evidence the user supplies.</li>
+      <li><strong>Released with care</strong>: CI on Node 20 and 22 across Linux, macOS and Windows, and every version published to npm and GitHub Releases from GitHub Actions with trusted publishing.</li>
     </ul>
     </div></div>
   </div>
@@ -80,6 +80,7 @@
         <li><a href="/work/">All work</a></li>
         <li><a href="/work/jantahr/">JantaHR</a></li>
         <li><a href="/work/rentwise/">RentWise</a></li>
+        <li><a href="/work/indian-option-mcp/">Indian Option MCP</a></li>
         <li><a href="/work/linkedin-mcp/">linkedin-mcp</a></li>
         <li><a href="/work/isp-evidence/">ISP Evidence</a></li>
       </ul></div>

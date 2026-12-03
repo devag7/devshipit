@@ -22,15 +22,21 @@ HR and payroll software for Indian companies: PF, ESI, professional tax, LWF and
 
 ### RentWise (Live)
 
-A rental platform for Bangalore with automated listing collection, real-time updates, map search and role-based access.
+Is your Bangalore rent fair? RentWise prices every listing against the median of real comparable listings, with a rent index, area pages and alerts.
 
-[Case study](https://devshipit.com/work/rentwise/) | [Source](https://github.com/devag7/rentwise)
+[Open](https://rentwise.devshipit.com) | [Case study](https://devshipit.com/work/rentwise/) | [Source](https://github.com/devag7/rentwise)
+
+### Indian Option MCP (On npm)
+
+A free, open-source MCP server for Indian options (NSE F&O): live option chains, Greeks, 34 strategies, open interest, max pain and IV against realised volatility, inside any AI assistant.
+
+[npm package](https://www.npmjs.com/package/indian-option-mcp) | [Case study](https://devshipit.com/work/indian-option-mcp/) | [Source](https://github.com/devag7/Indian-Option-MCP)
 
 ### linkedin-mcp (On npm)
 
-A 36-tool LinkedIn integration for AI assistants, with caching, rate limiting and retries.
+A 24-tool LinkedIn integration for AI assistants, with a built-in safety layer and gated writes.
 
-[npm package](https://www.npmjs.com/package/linkedin-mcp-tools) | [Case study](https://devshipit.com/work/linkedin-mcp/)
+[npm package](https://www.npmjs.com/package/linkedin-mcp-tools) | [Case study](https://devshipit.com/work/linkedin-mcp/) | [Source](https://github.com/devag7/linkedin-mcp)
 
 ### ISP Evidence (In testing)
 
@@ -58,8 +64,8 @@ How a project works, and more answers: https://devshipit.com/services/
 
 ## Proof in the work, not the words.
 
-- **4**: Products designed, built and shipped solo
-- **36**: Tools in the linkedin-mcp server, published on npm
+- **5**: Products designed, built and shipped solo
+- **57**: Tools across two open-source MCP servers on npm
 - **3**: MERN apps taken to production as a full-stack intern
 - **15k+**: People following my engineering posts on LinkedIn
 
@@ -71,7 +77,7 @@ DevShipIt is the trading name of Dev Agarwalla, a full-stack developer in Bengal
 
 ### Who will build my project?
 
-Dev Agarwalla, personally. He is the founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS, shipped three MERN applications to production as a full-stack intern at Cyber Secure India, and has built and shipped four products of his own. [About Dev](https://devshipit.com/about/).
+Dev Agarwalla, personally. He is the founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS, shipped three MERN applications to production as a full-stack intern at Cyber Secure India, and has built and shipped five products of his own. [About Dev](https://devshipit.com/about/).
 
 ### How much does a website or web app cost?
 

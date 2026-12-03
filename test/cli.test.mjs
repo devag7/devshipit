@@ -40,7 +40,7 @@ test("cli: every command prints real data", async () => {
   assert.equal(profile.code, 0);
   assert.match(profile.out, /^Dev Agarwalla \(DevShipIt\)/);
   const projects = await cli("projects");
-  for (const n of ["JantaHR", "RentWise", "linkedin-mcp", "ISP Evidence"]) assert.match(projects.out, new RegExp(n));
+  for (const n of ["JantaHR", "RentWise", "Indian Option MCP", "linkedin-mcp", "ISP Evidence"]) assert.match(projects.out, new RegExp(n));
   assert.match((await cli("project", "jantahr")).out, /JantaHR \[Live\]/);
   assert.match((await cli("services")).out, /written quote/);
   assert.match((await cli("faq")).out, /\?\n  /);

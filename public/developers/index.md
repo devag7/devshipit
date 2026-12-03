@@ -16,7 +16,7 @@ A read-only JSON API at `https://devshipit.com/api/v1` with the same facts as th
 | --- | --- | --- |
 | `GET /api/v1/` | `getApiIndex` | API name, version and every endpoint |
 | `GET /api/v1/profile` | `getProfile` | Who Dev is, his experience and stack |
-| `GET /api/v1/projects` | `listProjects` | JantaHR, RentWise, linkedin-mcp and ISP Evidence |
+| `GET /api/v1/projects` | `listProjects` | JantaHR, RentWise, Indian Option MCP, linkedin-mcp and ISP Evidence |
 | `GET /api/v1/projects/{slug}` | `getProject` | One project, for example jantahr |
 | `GET /api/v1/services` | `listServices` | Freelance services |
 | `GET /api/v1/faq` | `listFaq` | Frequently asked questions with answers |
@@ -30,7 +30,7 @@ To use it as tools for a model with function calling, load the OpenAPI document:
 
 Every error is RFC 9457 problem details, sent as `application/problem+json`, with three extra members: `code` (stable and machine-readable), `hint` (what to do next) and `docs`. Errors never repeat the request path or parameters back. The `type` URI of each error opens its row below. Clients that ask for JSON also get problem details for a missing page or file anywhere on the site.
 
-`{"type": "https://devshipit.com/developers/#error-project_not_found", "title": "Project not found", "status": 404, "detail": "There is no project with that slug. Valid slugs: jantahr, rentwise, linkedin-mcp, isp-evidence.", "code": "project_not_found", "hint": "Call GET /api/v1/projects for the valid slugs.", "docs": "https://devshipit.com/developers/"}`
+`{"type": "https://devshipit.com/developers/#error-project_not_found", "title": "Project not found", "status": 404, "detail": "There is no project with that slug. Valid slugs: jantahr, rentwise, indian-option-mcp, linkedin-mcp, isp-evidence.", "code": "project_not_found", "hint": "Call GET /api/v1/projects for the valid slugs.", "docs": "https://devshipit.com/developers/"}`
 
 | code | Status | Meaning | What to do |
 | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ Source: [github.com/devag7/devshipit/tree/main/cli](https://github.com/devag7/de
 A public, read-only Model Context Protocol server runs at `https://devshipit.com/mcp` over Streamable HTTP. It needs no sign-in and does not store anything you send.
 
 - `get_profile`: who Dev is, where he works, his experience and stack
-- `list_projects`: JantaHR, RentWise, linkedin-mcp and ISP Evidence with their status and links
+- `list_projects`: JantaHR, RentWise, Indian Option MCP, linkedin-mcp and ISP Evidence with their status and links
 - `list_services` and `get_faq`: freelance services and answers to common questions
 - `list_pages` and `get_page`: every public page as Markdown
 - `get_contact`: which email address to use for freelance work, general enquiries or JantaHR
@@ -80,9 +80,10 @@ Send `Accept: text/markdown` with a request for any page and you get Markdown in
 
 ## Published developer tools
 
-- [linkedin-mcp-tools](https://www.npmjs.com/package/linkedin-mcp-tools) on npm: a 36-tool LinkedIn integration for AI assistants, with caching, rate limiting and retries. [linkedin-mcp case study](https://devshipit.com/work/linkedin-mcp/).
+- [indian-option-mcp](https://www.npmjs.com/package/indian-option-mcp) on npm: live NSE option chains, Greeks, 34 strategies and IV analysis for AI assistants. [Indian Option MCP case study](https://devshipit.com/work/indian-option-mcp/).
+- [linkedin-mcp-tools](https://www.npmjs.com/package/linkedin-mcp-tools) on npm: a 24-tool LinkedIn integration for AI assistants, with a built-in safety layer. [linkedin-mcp case study](https://devshipit.com/work/linkedin-mcp/).
 - [JantaHR developer docs](https://jantahr.devshipit.com/developers): the REST API with its [OpenAPI specification](https://jantahr.devshipit.com/openapi.json), and JantaHR's own MCP server for plans, pages and contact details.
-- [github.com/devag7](https://github.com/devag7): source for JantaHR, RentWise, linkedin-mcp and this site.
+- [github.com/devag7](https://github.com/devag7): source for JantaHR, RentWise, Indian Option MCP, linkedin-mcp and this site.
 
 ## Questions
 
