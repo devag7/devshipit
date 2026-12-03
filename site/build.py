@@ -103,7 +103,7 @@ def parse(path):
 # ---------- shared chrome ----------
 NAV = [("Work", "/work/", "work"), ("Services", "/services/", "services"), ("About", "/about/", "about"), ("Pricing", "/pricing/", "pricing")]
 MENU = [("Work", "/work/"), ("Services", "/services/"), ("About", "/about/"), ("Pricing", "/pricing/"), ("Developers", "/developers/"), ("Contact", "/contact/")]
-LASTMOD = "2026-12-02"
+LASTMOD = "2026-12-03"
 INDEXNOW_KEY = "65e5a2c9e4e9ca153a417f71ef59cc9d"
 
 
@@ -306,7 +306,7 @@ PERSON_NODE = {
     "address": {"@type": "PostalAddress", "addressLocality": "Bengaluru", "addressRegion": "Karnataka", "addressCountry": "IN"},
     "email": "mailto:" + HELLO, "image": SITE + "/icon-512.png",
     "brand": {"@id": BIZ_ID},
-    "sameAs": [ME + "/", GITHUB, LINKEDIN, "https://x.com/DevAgarwalla", "https://www.npmjs.com/package/linkedin-mcp-tools", "https://www.npmjs.com/package/indian-option-mcp", "https://aeoledger.com/about/"],
+    "sameAs": [ME + "/", GITHUB, LINKEDIN, "https://x.com/DevAgarwalla", "https://www.npmjs.com/~devag7", "https://www.npmjs.com/package/linkedin-mcp-tools", "https://www.npmjs.com/package/indian-option-mcp", "https://dev.to/devag7", "https://glama.ai/mcp/servers/@devag7", "https://cal.com/dev-ag", "https://aeoledger.com/about/"],
 }
 BUSINESS_NODE = {
     "@type": "ProfessionalService", "@id": BIZ_ID, "name": "DevShipIt", "alternateName": "DevShipIt by Dev Agarwalla",
