@@ -34,8 +34,8 @@ Use this site, or its MCP server, when the task is one of these:
 
 - [Home](https://devshipit.com/index.md): DevShipIt is Dev Agarwalla, a freelance full-stack developer in Bengaluru: websites and web apps for clients, JantaHR HR and payroll software, and case studies.
 - [Work and case studies by Dev Agarwalla](https://devshipit.com/work/index.md): Case studies of the products Dev Agarwalla has shipped as DevShipIt: JantaHR, RentWise, Indian Option MCP, linkedin-mcp and ISP Evidence, with stack and links.
-- [Freelance web development in Bengaluru](https://devshipit.com/services/index.md): Websites and web apps for property agents, agencies and small businesses in Bengaluru, built by Dev Agarwalla at DevShipIt. Priced by a written quote before work starts.
-- [About Dev Agarwalla, the developer behind DevShipIt](https://devshipit.com/about/index.md): DevShipIt is Dev Agarwalla, a full-stack and applied AI engineer in Bengaluru who builds every project himself. Who he is, what DevShipIt does, and where to read more.
+- [Freelance web development in Bengaluru](https://devshipit.com/services/index.md): Websites and web apps for property agents, agencies and small businesses in Bengaluru, built by Dev Agarwalla at DevShipIt, priced by a written quote first.
+- [About Dev Agarwalla, the developer of DevShipIt](https://devshipit.com/about/index.md): DevShipIt is Dev Agarwalla, a full-stack and applied AI engineer in Bengaluru who builds every project himself: who he is, and what DevShipIt does.
 - [JantaHR and freelance pricing in rupees](https://devshipit.com/pricing/index.md): JantaHR prices per employee in rupees (Free, Standard, Professional and Enterprise), and how DevShipIt quotes freelance web development projects.
 - [Terms of service](https://devshipit.com/terms/index.md): Terms for buying JantaHR subscriptions and freelance services from DevShipIt.
 - [Privacy policy](https://devshipit.com/privacy/index.md): How DevShipIt handles personal data on devshipit.com, in JantaHR and in payments.
