@@ -104,7 +104,7 @@ def parse(path):
 NAV = [("Work", "/work/", "work"), ("Services", "/services/", "services"), ("About", "/about/", "about"), ("Pricing", "/pricing/", "pricing")]
 MENU = [("Work", "/work/"), ("Services", "/services/"), ("About", "/about/"), ("Pricing", "/pricing/"), ("Developers", "/developers/"), ("Contact", "/contact/")]
 LASTMOD = "2026-12-03"
-INDEXNOW_KEY = "65e5a2c9e4e9ca153a417f71ef59cc9d"
+INDEXNOW_KEY = "dfa638055e1c43d9b00600c5f455a074"  # same key on me.devshipit.com and in OpenSEO
 
 
 PAGES = []  # (path, title, description) for every public page, in sitemap order
@@ -387,7 +387,7 @@ STEPS = [
 
 
 def home():
-    h = head("DevShipIt | Dev Agarwalla, freelance full-stack developer in Bengaluru",
+    h = head("DevShipIt | Dev Agarwalla, full-stack developer in Bengaluru",
              "DevShipIt is Dev Agarwalla, a freelance full-stack developer in Bengaluru: websites and web apps for clients, JantaHR HR and payroll software, and case studies.",
              "/", ld=[PERSON_NODE, BUSINESS_NODE, WEBSITE_NODE, faq_node(HOME_FAQ, "/")],
              extra='<link rel="stylesheet" href="/assets/home.css">\n<link rel="preload" as="image" href="/assets/img/code-dim.webp" imagesrcset="/assets/img/code-dim-1200.webp 1200w, /assets/img/code-dim.webp 2400w" imagesizes="100vw" type="image/webp" fetchpriority="high">\n')
@@ -590,7 +590,7 @@ GALLERY = f"""<div class="gallery">
 CASE_TITLES = {
     "jantahr": "JantaHR case study: Indian HR and payroll SaaS | DevShipIt",
     "rentwise": "RentWise case study: Bangalore rental platform | DevShipIt",
-    "indian-option-mcp": "Indian Option MCP case study: NSE options MCP server | DevShipIt",
+    "indian-option-mcp": "Indian Option MCP case study: NSE options server | DevShipIt",
     "linkedin-mcp": "linkedin-mcp case study: LinkedIn MCP server | DevShipIt",
     "isp-evidence": "ISP Evidence case study: Android network logger | DevShipIt",
 }
@@ -762,8 +762,8 @@ def about():
     page = {"@type": "AboutPage", "@id": SITE + path + "#page", "url": SITE + path, "name": "About DevShipIt and Dev Agarwalla",
             "about": {"@id": BIZ_ID}, "mainEntity": {"@id": DEV_ID}, "isPartOf": {"@id": SITE_ID}, "breadcrumb": {"@id": crumb["@id"]},
             "relatedLink": ME + "/", "dateModified": LASTMOD}
-    h = head("About Dev Agarwalla, the developer behind DevShipIt | DevShipIt",
-             "DevShipIt is Dev Agarwalla, a full-stack and applied AI engineer in Bengaluru who builds every project himself. Who he is, what DevShipIt does, and where to read more.",
+    h = head("About Dev Agarwalla, the developer of DevShipIt",
+             "DevShipIt is Dev Agarwalla, a full-stack and applied AI engineer in Bengaluru who builds every project himself: who he is, and what DevShipIt does.",
              path, ld=[crumb, page, PERSON_NODE, BUSINESS_NODE])
     b = gnav("about")
     b += f"""<main id="main">
@@ -809,7 +809,7 @@ def services_page():
                                     "areaServed": {"@type": "City", "name": "Bengaluru"}}} for x in SERVICES]}
     biz = {**BUSINESS_NODE, "hasOfferCatalog": {"@id": catalog["@id"]}}
     h = head("Freelance web development in Bengaluru | DevShipIt",
-             "Websites and web apps for property agents, agencies and small businesses in Bengaluru, built by Dev Agarwalla at DevShipIt. Priced by a written quote before work starts.",
+             "Websites and web apps for property agents, agencies and small businesses in Bengaluru, built by Dev Agarwalla at DevShipIt, priced by a written quote first.",
              path, ld=[crumb, biz, catalog, faq_node(SERVICES_FAQ, path)], extra='<link rel="stylesheet" href="/assets/home.css">\n')
     b = gnav("services")
     rows = "".join(f'<li class="rv" id="{x["slug"]}"><a class="row" href="/contact/" data-contact data-topic="{t}"><span class="n">0{i+1}</span><h3>{x["name"]}</h3><p>{x["summary"]}</p><span class="rbadge" aria-hidden="true">{phos("arrow-up-right")}</span></a></li>'

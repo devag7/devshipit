@@ -221,7 +221,7 @@
   "pages": [
     {
       "path": "/",
-      "title": "DevShipIt | Dev Agarwalla, freelance full-stack developer in Bengaluru",
+      "title": "DevShipIt | Dev Agarwalla, full-stack developer in Bengaluru",
       "description": "DevShipIt is Dev Agarwalla, a freelance full-stack developer in Bengaluru: websites and web apps for clients, JantaHR HR and payroll software, and case studies."
     },
     {
@@ -232,12 +232,12 @@
     {
       "path": "/services/",
       "title": "Freelance web development in Bengaluru | DevShipIt",
-      "description": "Websites and web apps for property agents, agencies and small businesses in Bengaluru, built by Dev Agarwalla at DevShipIt. Priced by a written quote before work starts."
+      "description": "Websites and web apps for property agents, agencies and small businesses in Bengaluru, built by Dev Agarwalla at DevShipIt, priced by a written quote first."
     },
     {
       "path": "/about/",
-      "title": "About Dev Agarwalla, the developer behind DevShipIt | DevShipIt",
-      "description": "DevShipIt is Dev Agarwalla, a full-stack and applied AI engineer in Bengaluru who builds every project himself. Who he is, what DevShipIt does, and where to read more."
+      "title": "About Dev Agarwalla, the developer of DevShipIt",
+      "description": "DevShipIt is Dev Agarwalla, a full-stack and applied AI engineer in Bengaluru who builds every project himself: who he is, and what DevShipIt does."
     },
     {
       "path": "/pricing/",
@@ -281,7 +281,7 @@
     },
     {
       "path": "/work/indian-option-mcp/",
-      "title": "Indian Option MCP case study: NSE options MCP server | DevShipIt",
+      "title": "Indian Option MCP case study: NSE options server | DevShipIt",
       "description": "Case study: Indian Option MCP, a free, open-source MCP server that puts live NSE option chains, Greeks, 34 strategies and IV analysis inside AI assistants."
     },
     {

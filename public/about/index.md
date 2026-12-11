@@ -1,6 +1,6 @@
 # About Dev Agarwalla
 
-> DevShipIt is Dev Agarwalla, a full-stack and applied AI engineer in Bengaluru who builds every project himself. Who he is, what DevShipIt does, and where to read more.
+> DevShipIt is Dev Agarwalla, a full-stack and applied AI engineer in Bengaluru who builds every project himself: who he is, and what DevShipIt does.
 
 DevShipIt is Dev Agarwalla, a full-stack and applied AI engineer in Bengaluru. Every DevShipIt project is built by him personally.
 
