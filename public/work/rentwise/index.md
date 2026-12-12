@@ -21,6 +21,7 @@ Finding a rental in Bangalore means checking several sites and refreshing them b
 - **Real-time updates.** Socket.io pushes changes to open sessions over WebSockets, so users see new data without reloading.
 - **Role-based access.** Four roles (guest, user, landlord and admin) each see and can do different things.
 - **Maps.** Mapbox GL JS powers the map views.
+- **Rent figures for the city.** The [Bangalore rent page](https://rentwise.devshipit.com/bangalore/rent) shows this month's median rent for a 1BHK, 2BHK and 3BHK, the cheapest and most expensive areas, and a page for each area, all worked out from live listings.
 - **Typed end to end.** The app is written in TypeScript on Next.js, with PostgreSQL (through Supabase) for data and Redis alongside it.
 
 ## RentWise 2.0

@@ -33,6 +33,7 @@ Indian payroll is mostly rules that keep changing: a provident fund wage ceiling
 - **Filing outputs.** EPF ECR, ESI, professional tax and LWF registers, bank advice and a quarterly TDS extract, plus a compliance calendar that ticks items off as they are filed.
 - **Everything around payroll.** Leave, geo-fenced attendance, onboarding and exits with full and final settlement, appraisals, recruitment, expenses and a helpdesk, with a guided setup for new companies.
 - **Privacy and security.** Supabase Auth with two-factor sign-in, field-level encryption for PAN, Aadhaar and bank details, row-level security and tools for the DPDP Act.
+- **Free calculators.** A [PF and ESI calculator](https://jantahr.devshipit.com/pf-calculator) and an [in-hand salary calculator](https://jantahr.devshipit.com/salary-calculator) that anyone can use without signing up. Both run the payroll engine's own rules, and tests check that they give the same answer as a payroll run.
 - **A real subscription business.** Per-seat plans billed through Razorpay subscriptions, with webhooks, invoices and a 14-day trial.
 
 ## How it runs
