@@ -578,7 +578,7 @@ CASE_TITLES = {
     "jantahr": "JantaHR case study: open-source HR and payroll, India | DevShipIt",
     "rentwise": "RentWise case study: a Bangalore flat rental site | DevShipIt",
     "stoop": "Stoop: an open-source Slack alternative, case study | DevShipIt",
-    "indian-option-mcp": "NSE option chain MCP server: Indian Option MCP | DevShipIt",
+    "indian-option-mcp": "NIFTY and NSE option chain MCP server: Indian Option MCP | DevShipIt",
     "linkedin-mcp": "LinkedIn MCP server for Claude and Cursor: linkedin-mcp | DevShipIt",
     "isp-evidence": "ISP Evidence case study: Android internet drop logger | DevShipIt",
 }
