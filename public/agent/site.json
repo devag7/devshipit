@@ -316,8 +316,8 @@
     },
     {
       "path": "/work/indian-option-mcp/",
-      "title": "NSE option chain MCP server: Indian Option MCP | DevShipIt",
-      "description": "An NSE option chain MCP server for Claude, Cursor and other AI assistants: live chains, Greeks, max pain, IV rank and 34 strategies. Free, open source, no API key."
+      "title": "NIFTY and NSE option chain MCP server: Indian Option MCP | DevShipIt",
+      "description": "The NIFTY, BANKNIFTY and NSE stock option chain in Claude or Cursor, through a free MCP server. Greeks, max pain, IV rank and 34 strategies. No API key."
     },
     {
       "path": "/work/linkedin-mcp/",

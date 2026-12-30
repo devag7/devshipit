@@ -1,8 +1,8 @@
 # Indian Option MCP: an NSE option chain MCP server
 
-> An NSE option chain MCP server for Claude, Cursor and other AI assistants: live chains, Greeks, max pain, IV rank and 34 strategies. Free, open source, no API key.
+> The NIFTY, BANKNIFTY and NSE stock option chain in Claude or Cursor, through a free MCP server. Greeks, max pain, IV rank and 34 strategies. No API key.
 
-An MCP server that gives Claude, Cursor or any AI assistant the NSE option chain. Ask for max pain, Greeks, IV rank or a priced iron condor in plain English. Free, with no API key and no broker account.
+An MCP server that gives Claude, Cursor or any AI assistant the NIFTY, BANKNIFTY and stock option chain from NSE. Ask for max pain, Greeks, IV rank or a priced iron condor in plain English. Free, with no API key and no broker account.
 
 [Source on GitHub](https://github.com/devag7/Indian-Option-MCP) [View on npm](https://www.npmjs.com/package/indian-option-mcp)
 
