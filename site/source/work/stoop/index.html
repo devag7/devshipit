@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stoop | Dev</title>
+<meta name="description" content="How I built Stoop, an open-source Slack alternative: channels, threads, huddles, shared docs and an assistant Claude can use. Free to self-host, Apache-2.0.">
+</head>
+<body>
+<main>
+<div class="wrap cs">
+  <a class="back" href="/#work">&larr; All work</a>
+  <h1>Stoop</h1>
+  <p class="lead">Team chat for teams that like Slack and don't like the bill. Channels, threads, huddles and shared docs, open source, and free to run on your own server.</p>
+  <dl class="meta">
+    <div><dt>Role</dt><dd>Design and development, solo</dd></div>
+    <div><dt>Open source since</dt><dd>December 2026</dd></div>
+    <div><dt>Status</dt><dd>Beta, live at <a href="https://stoop.devshipit.com">stoop.devshipit.com</a></dd></div>
+    <div><dt>Price</dt><dd>Hosted is free for now, self-hosted is free</dd></div>
+    <div><dt>Stack</dt><dd>Next.js 15, tRPC, Drizzle, PostgreSQL 17, Yjs, Cloudflare Workers</dd></div>
+    <div><dt>License</dt><dd>Apache-2.0</dd></div>
+  </dl>
+  <div class="prose">
+    <h2>The problem</h2>
+    <p>Slack Pro is $8.75 per person a month (slack.com, October 2026). For a team of 30 that is over $3,000 a year for chat, and the messages live on someone else's server.</p>
+    <h2>What works today</h2>
+    <ul>
+      <li><strong>Chat.</strong> Public and private channels, direct messages, threads, reactions, pins, scheduled messages, reminders, and search with filters like <code>from:</code> and <code>in:</code>.</li>
+      <li><strong>Huddles.</strong> Voice and screen sharing for up to six people. The audio goes straight between browsers.</li>
+      <li><strong>Docs.</strong> Several people can edit the same page at once, next to the conversation it belongs to.</li>
+      <li><strong>An assistant that asks first.</strong> It uses your own Anthropic, Google or OpenAI-compatible key, or a local model through Ollama. When it wants to change something, it shows you the change and waits for your yes.</li>
+      <li><strong>Claude over MCP.</strong> Claude can catch you up on a channel or draft a reply, with the same rule: it proposes, a person approves.</li>
+    </ul>
+    <h2>Run it yourself</h2>
+    <p>One command installs it on a Linux server with Docker and 2 GB of memory:</p>
+    <p><code>curl -fsSL https://raw.githubusercontent.com/devag7/stoop/main/infra/install.sh | bash</code></p>
+    <p>You get every feature with no seat limit. Every table that belongs to a workspace has row-level security, and a migration refuses to run if a new table has none.</p>
+    <h2>What it does not do yet</h2>
+    <p>There is no import from Slack, no camera video in huddles and no native mobile app. No team other than mine has used it yet, so treat it as a beta and keep the backups the installer sets up.</p>
+  </div>
+  <div class="next">
+    <a class="btn primary" href="https://stoop.devshipit.com" rel="noopener">Open Stoop</a>
+    <a class="btn" href="https://github.com/devag7/Stoop" rel="noopener">Source on GitHub</a>
+  </div>
+</div>
+</main>
+</body>
+</html>

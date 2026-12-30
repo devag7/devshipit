@@ -1,31 +1,29 @@
 # ISP Evidence
 
-> Case study: ISP Evidence, an Android app that logs connection drops, latency and jitter and exports a PDF report for ISP complaints.
+> ISP Evidence, an Android app I built that logs internet drops, latency and jitter and exports a PDF for a complaint to your provider. Not released.
 
-An Android app that turns "my internet keeps dropping" into evidence: it logs every drop, latency and jitter reading, then exports a PDF report you can send with a complaint.
+An Android app that logs internet drops, latency and jitter, and turns the log into a PDF you can attach to a complaint.
 
-[Ask about ISP Evidence](mailto:jantahr@devshipit.com?subject=ISP%20Evidence)
+[Ask about ISP Evidence](mailto:hello@devshipit.com?subject=ISP%20Evidence)
 
 - **Role**: Product, design and development, solo
-- **Started**: 2026
-- **Status**: In testing on Google Play (internal track)
+- **Built**: 2026
+- **Status**: Not released, no longer in development
 - **Platform**: Android
 
 ## The problem
 
-When home internet is unreliable, a complaint to the provider usually comes down to your word against theirs. A support agent asks for proof, and most people have none.
+When home internet is unreliable, a complaint to the provider comes down to your word against theirs. The support agent asks for proof, and most people have none.
 
 ## What it does
 
-- **Logs connection drops** as they happen.
+- **Logs connection drops** with the time of each one.
 - **Measures latency and jitter** over time.
-- **Exports a PDF report** that summarizes the log, ready to attach to an ISP complaint.
+- **Exports a PDF report** of the log, ready to attach to a complaint.
 
 ## Where it stands
 
-The app is on the Google Play internal testing track while I work through feedback ahead of a wider release.
-
-This is the first Android app I am taking to Google Play, so the release process itself is part of what I am learning here.
+I built it, tested it on Google Play's internal track and stopped there in December 2026. It was never released, so you can't download it. My live products are on the [work page](https://devshipit.com/work/).
 
 ---
 

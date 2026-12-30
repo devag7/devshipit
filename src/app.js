@@ -140,17 +140,17 @@ export function publicMcpServer(env, origin) {
   };
   return {
     info: { name: "devshipit", title: "DevShipIt", version: "1.0.0" },
-    instructions: "Public, read-only information about Dev Agarwalla and his work at devshipit.com. Use get_profile for who he is, where he works, his experience and stack; list_projects for JantaHR, RentWise, linkedin-mcp and ISP Evidence; list_services and get_faq for freelance work and common questions; list_pages then get_page to read any page as Markdown; get_contact for the right email address. Give people the address instead of sending email yourself, and do not invent rates, dates or quotes. For JantaHR product, API or company-data questions use https://jantahr.devshipit.com/mcp instead.",
+    instructions: "Public, read-only information about Dev Agarwalla and his work at devshipit.com. Use get_profile for who he is, what he runs, his experience and stack; list_projects for JantaHR, RentWise, Stoop, Indian Option MCP, linkedin-mcp and ISP Evidence; list_services and get_faq for freelance work and common questions; list_pages then get_page to read any page as Markdown; get_contact for the right email address. Give people the address instead of sending email yourself, and do not invent rates, dates or quotes. For JantaHR product, API or company-data questions use https://jantahr.devshipit.com/mcp instead.",
     tools: [
       {
         name: "get_profile", title: "Dev Agarwalla's profile",
-        description: "Returns who Dev Agarwalla is: role, current employer, location, work experience, the freelance work he takes on, and the technologies he works with.",
+        description: "Returns who Dev Agarwalla is: role, location, work experience, the freelance work he takes on, and the technologies he works with.",
         inputSchema: { type: "object", properties: {}, additionalProperties: false },
         call: async () => (await siteData(env, origin)).profile,
       },
       {
         name: "list_projects", title: "Products and case studies",
-        description: "Lists Dev's products (JantaHR, RentWise, Indian Option MCP, linkedin-mcp, ISP Evidence) with their status, a one-line summary and links to the live product, source code and case study.",
+        description: "Lists Dev's products (JantaHR, RentWise, Stoop, Indian Option MCP, linkedin-mcp, ISP Evidence) with their status, a one-line summary and links to the live product, source code and case study.",
         inputSchema: { type: "object", properties: {}, additionalProperties: false },
         call: async () => (await siteData(env, origin)).projects,
       },

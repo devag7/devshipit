@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>linkedin-mcp case study: LinkedIn MCP server | DevShipIt</title>
-<meta name="description" content="Case study: linkedin-mcp, a 24-tool LinkedIn integration for AI assistants with a built-in safety layer, open source and published on npm as linkedin-mcp-tools.">
+<title>LinkedIn MCP server for Claude and Cursor: linkedin-mcp | DevShipIt</title>
+<meta name="description" content="A LinkedIn MCP server for Claude, Cursor and Codex: 24 tools for profiles, jobs, companies, feed and inbox. Runs on your computer, writes off by default. MIT.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://devshipit.com/work/linkedin-mcp/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -18,15 +18,15 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DevShipIt">
 <meta property="og:locale" content="en_IN">
-<meta property="og:title" content="linkedin-mcp case study | DevShipIt">
-<meta property="og:description" content="Case study: linkedin-mcp, a 24-tool LinkedIn integration for AI assistants with a built-in safety layer, open source and published on npm as linkedin-mcp-tools.">
+<meta property="og:title" content="LinkedIn MCP server for Claude and Cursor: linkedin-mcp | DevShipIt">
+<meta property="og:description" content="A LinkedIn MCP server for Claude, Cursor and Codex: 24 tools for profiles, jobs, companies, feed and inbox. Runs on your computer, writes off by default. MIT.">
 <meta property="og:url" content="https://devshipit.com/work/linkedin-mcp/">
 <meta property="og:image" content="https://devshipit.com/assets/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://devshipit.com/work/linkedin-mcp/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://devshipit.com/"},{"@type":"ListItem","position":2,"name":"Work","item":"https://devshipit.com/work/"},{"@type":"ListItem","position":3,"name":"linkedin-mcp","item":"https://devshipit.com/work/linkedin-mcp/"}]},{"@type":"SoftwareApplication","@id":"https://devshipit.com/work/linkedin-mcp/#product","name":"linkedin-mcp","description":"A 24-tool LinkedIn integration for AI assistants, with a built-in safety layer and gated writes.","author":{"@id":"https://me.devshipit.com/#person"},"publisher":{"@id":"https://devshipit.com/#business"},"mainEntityOfPage":"https://devshipit.com/work/linkedin-mcp/","sameAs":["https://github.com/devag7/linkedin-mcp"],"url":"https://www.npmjs.com/package/linkedin-mcp-tools","applicationCategory":"DeveloperApplication","operatingSystem":"Node.js","isAccessibleForFree":true}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://devshipit.com/work/linkedin-mcp/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://devshipit.com/"},{"@type":"ListItem","position":2,"name":"Work","item":"https://devshipit.com/work/"},{"@type":"ListItem","position":3,"name":"linkedin-mcp","item":"https://devshipit.com/work/linkedin-mcp/"}]},{"@type":"SoftwareApplication","@id":"https://devshipit.com/work/linkedin-mcp/#product","name":"linkedin-mcp","description":"A LinkedIn MCP server with 24 tools for profiles, jobs, companies, feed and inbox. It runs on your own computer, and writes stay off until you turn them on.","author":{"@id":"https://me.devshipit.com/#person"},"publisher":{"@id":"https://devshipit.com/#business"},"mainEntityOfPage":"https://devshipit.com/work/linkedin-mcp/","sameAs":["https://github.com/devag7/linkedin-mcp"],"url":"https://www.npmjs.com/package/linkedin-mcp-tools","applicationCategory":"DeveloperApplication","operatingSystem":"Windows, macOS, Linux","softwareRequirements":"Node.js 20 or newer","isAccessibleForFree":true,"license":"https://opensource.org/license/mit"},{"@type":"FAQPage","@id":"https://devshipit.com/work/linkedin-mcp/#faq","mainEntity":[{"@type":"Question","name":"Is this an official LinkedIn MCP server?","acceptedAnswer":{"@type":"Answer","text":"No. It is an independent open-source project and LinkedIn has nothing to do with it. It works through your own signed-in browser session."}},{"@type":"Question","name":"Can my LinkedIn account be restricted for using it?","acceptedAnswer":{"@type":"Answer","text":"Yes, it can. LinkedIn's User Agreement does not allow automation. The server paces requests, caps them per day and stops at a security check, which lowers the risk without removing it."}},{"@type":"Question","name":"How do I connect LinkedIn to Claude?","acceptedAnswer":{"@type":"Answer","text":"Sign in once with npx -y linkedin-mcp-tools@latest --login, then run claude mcp add linkedin -- npx -y linkedin-mcp-tools@latest. For Claude Desktop, paste the config from the README and restart the app."}},{"@type":"Question","name":"Where does my LinkedIn data go?","acceptedAnswer":{"@type":"Answer","text":"It stays between your computer, LinkedIn and the AI assistant you use. There is no server of mine in the middle, and the package sends no telemetry."}},{"@type":"Question","name":"Can it send messages and post for me?","acceptedAnswer":{"@type":"Answer","text":"Only if you turn writes on. Even then every message, post or connection request shows a preview, and it goes out after you approve that exact one."}}]}]}</script>
 <link rel="alternate" type="text/markdown" href="https://devshipit.com/work/linkedin-mcp/index.md" title="This page as Markdown">
 </head>
 <body>
@@ -41,27 +41,41 @@
 <section class="page-head">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/work/">Work</a></li><li aria-current="page">linkedin-mcp</li></ol></nav>
-    <h1>linkedin-mcp</h1>
-    <p class="lead">A Model Context Protocol server that gives AI assistants structured LinkedIn data (profiles, people, jobs, companies, feed and inbox) through 24 tools, with a safety layer that keeps every call within conservative limits.</p>
+    <h1>linkedin-mcp: <span class="tone">a LinkedIn MCP server</span></h1>
+    <p class="lead">A LinkedIn MCP server for Claude, Cursor, Codex or any MCP client. It has 24 tools for profiles, people, jobs, companies, your feed and your inbox, and it runs on your own computer through your own signed-in Chrome.</p>
     <div class="btns"><a class="btn" href="https://github.com/devag7/linkedin-mcp" rel="noopener">Source on GitHub</a><a class="btn ghost" href="https://www.npmjs.com/package/linkedin-mcp-tools" rel="noopener">View on npm</a></div>
   </div>
 </section>
 <section class="doc">
   <div class="wrap">
-    <div class="card meta-card"><dl class="meta"><div><dt>Role</dt><dd>Design, development and publishing, solo</dd></div><div><dt>Built</dt><dd>June 2026, version 4.4 in October 2026</dd></div><div><dt>Status</dt><dd>Published on npm, open source</dd></div><div><dt>Package</dt><dd>linkedin-mcp-tools</dd></div><div><dt>Stack</dt><dd>TypeScript, Node.js, MCP, Patchright</dd></div><div><dt>License</dt><dd>MIT</dd></div></dl></div>
+    <div class="card meta-card"><dl class="meta"><div><dt>Role</dt><dd>Design, development and publishing, solo</dd></div><div><dt>Built</dt><dd>June 2026 to now, version 4.5 in December</dd></div><div><dt>Status</dt><dd>Published on npm, open source</dd></div><div><dt>Package</dt><dd>linkedin-mcp-tools</dd></div><div><dt>Stack</dt><dd>TypeScript, Node.js, MCP, Patchright</dd></div><div><dt>License</dt><dd>MIT</dd></div></dl></div>
     
     <div class="doc-in doc-prose"><div class="prose">
-<h2>The problem</h2>
-    <p>AI assistants are useful for job search, recruiting and networking work, but they can only act on LinkedIn if something exposes it to them in a form they can call safely. Plain API calls are blocked, and tools that click through the page are slow and fragile. I built that layer.</p>
+<h2>Read this first</h2>
+    <p>This is unofficial. Automating LinkedIn breaks its User Agreement and can get your account restricted. The limits below lower that risk, and nothing can remove it.</p>
+    <h2>Install</h2>
+    <p>You need Node.js 20 or newer and Google Chrome. Sign in once, in a real Chrome window:</p>
+    <p><code>npx -y linkedin-mcp-tools@latest --login</code></p>
+    <p>Then add it to Claude Code:</p>
+    <p><code>claude mcp add linkedin -- npx -y linkedin-mcp-tools@latest</code></p>
+    <p>Claude Desktop, Cursor, VS Code and Codex are covered in the <a href="https://github.com/devag7/linkedin-mcp#readme" rel="noopener">README</a>.</p>
     <h2>What I built</h2>
     <ul>
-      <li><strong>24 tools</strong> that return LinkedIn profiles, people, job and company search, feed and messaging as structured JSON.</li>
-      <li><strong>A real browser session</strong>: a persistent Chrome profile driven by Patchright, with requests made from the signed-in page instead of clicking through it.</li>
-      <li><strong>A safety layer on every call</strong>: a queue, pacing, daily budgets and a circuit breaker. Writes (connect, message, post, react, comment) are off by default and need a preview token and an explicit confirmation.</li>
-      <li><strong>Job search helpers</strong>: a local application tracker with CSV export, a follow-up queue, interview practice and draft resume bullets built only from evidence the user supplies.</li>
-      <li><strong>Released with care</strong>: CI on Node 20 and 22 across Linux, macOS and Windows, and every version published to npm and GitHub Releases from GitHub Actions with trusted publishing.</li>
+      <li><strong>24 tools</strong> that return profiles, people, job and company search, feed, notifications and messages as structured JSON. That is version 4.5 on npm. The code on GitHub has two more, for editing your own profile, which come with the next release.</li>
+      <li><strong>No middleman.</strong> There is no hosted service and no telemetry. Requests go out from your own signed-in Chrome page, and the session stays in a folder on your computer.</li>
+      <li><strong>Writes are off until you turn them on.</strong> Connecting, messaging, posting, reacting and commenting each show a preview first. The approval for that preview lasts five minutes and works for that one action.</li>
+      <li><strong>Limits on every call.</strong> Requests are queued and paced, with daily caps of 20 connections and 50 messages. It stops by itself when LinkedIn shows a security check.</li>
+      <li><strong>Job applications.</strong> It can compare a job post with facts you give it, draft resume points from those facts only, and export a tracker as CSV. It never fills in or submits an application.</li>
     </ul>
+    <h2>Releases</h2>
+    <p>CI runs on Node 20 and 22 across Linux, macOS and Windows, and each version goes to npm and GitHub Releases from GitHub Actions with trusted publishing.</p>
     </div></div>
+  </div>
+</section>
+<section class="block" id="questions" aria-labelledby="h-faq">
+  <div class="wrap">
+    <h2 id="h-faq">Questions</h2>
+    <div class="faq"><details><summary>Is this an official LinkedIn MCP server?<svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#ph-plus"/></svg></summary><div class="a"><p>No. It is an independent open-source project and LinkedIn has nothing to do with it. It works through your own signed-in browser session.</p></div></details><details><summary>Can my LinkedIn account be restricted for using it?<svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#ph-plus"/></svg></summary><div class="a"><p>Yes, it can. LinkedIn&#x27;s User Agreement does not allow automation. The server paces requests, caps them per day and stops at a security check, which lowers the risk without removing it.</p></div></details><details><summary>How do I connect LinkedIn to Claude?<svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#ph-plus"/></svg></summary><div class="a"><p>Sign in once with npx -y linkedin-mcp-tools@latest --login, then run claude mcp add linkedin -- npx -y linkedin-mcp-tools@latest. For Claude Desktop, paste the config from the README and restart the app.</p></div></details><details><summary>Where does my LinkedIn data go?<svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#ph-plus"/></svg></summary><div class="a"><p>It stays between your computer, LinkedIn and the AI assistant you use. There is no server of mine in the middle, and the package sends no telemetry.</p></div></details><details><summary>Can it send messages and post for me?<svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#ph-plus"/></svg></summary><div class="a"><p>Only if you turn writes on. Even then every message, post or connection request shows a preview, and it goes out after you approve that exact one.</p></div></details></div>
   </div>
 </section>
 </main>
@@ -75,19 +89,20 @@
   </div>
   <div class="wrap">
     <div class="foot-cols">
-      <div class="f-about"><a class="brand" href="/"><img src="/assets/img/logo.svg" width="1969" height="453" alt="DevShipIt home"></a><p>DevShipIt is where Dev Agarwalla, a freelance full-stack developer in Bengaluru, ships products, case studies and client work.</p></div>
+      <div class="f-about"><a class="brand" href="/"><img src="/assets/img/logo.svg" width="1969" height="453" alt="DevShipIt home"></a><p>DevShipIt is Dev Agarwalla, a freelance full-stack developer in Bengaluru, and the products he builds and runs.</p></div>
       <div><h3>Work</h3><ul>
         <li><a href="/work/">All work</a></li>
         <li><a href="/work/jantahr/">JantaHR</a></li>
         <li><a href="/work/rentwise/">RentWise</a></li>
+        <li><a href="/work/stoop/">Stoop</a></li>
         <li><a href="/work/indian-option-mcp/">Indian Option MCP</a></li>
         <li><a href="/work/linkedin-mcp/">linkedin-mcp</a></li>
-        <li><a href="/work/isp-evidence/">ISP Evidence</a></li>
       </ul></div>
       <div><h3>Company</h3><ul>
         <li><a href="/about/">About</a></li>
         <li><a href="/services/">Services</a></li>
         <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/website-cost-india/">Website cost in India</a></li>
         <li><a href="/terms/">Terms</a></li>
         <li><a href="/privacy/">Privacy</a></li>
         <li><a href="/refunds/">Cancellation and refunds</a></li>

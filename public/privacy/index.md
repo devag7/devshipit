@@ -2,13 +2,13 @@
 
 > How DevShipIt handles personal data on devshipit.com, in JantaHR and in payments.
 
-Last updated October 2026
+Last updated December 2026
 
 DevShipIt is run by Dev Agarwalla, an individual developer based in Bengaluru, Karnataka, India. In these pages "we" and "us" mean Dev Agarwalla trading as DevShipIt.
 
 ## This website
 
-devshipit.com has no sign-in, forms, cookies or analytics. Our hosting provider, Cloudflare, keeps short-lived technical logs (such as IP addresses) to deliver the site and protect it from abuse.
+devshipit.com has no sign-in and sets no cookies of its own. The contact form opens your own email app with the message ready, and nothing you type reaches us until you send that email. Cloudflare Web Analytics counts page views, the site that sent you and how fast the page loaded, without cookies. Our hosting provider, Cloudflare, also keeps short-lived technical logs (such as IP addresses) to deliver the site and protect it from abuse.
 
 ## When you email us
 

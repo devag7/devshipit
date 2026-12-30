@@ -15,6 +15,7 @@ html.intro .loader {
 .ld-bar { height: 1px; background: rgba(255, 255, 255, 0.14); }
 .ld-bar i { display: block; height: 100%; width: 0; background: var(--accent-hi); transition: width 0.1s ease-out; }
 .ld-row { display: flex; justify-content: space-between; margin-top: 12px; font-size: 13px; color: var(--fg-3); }
+.ld-row [data-t]::before { content: attr(data-t); }
 .ld-row b { font-weight: 500; color: var(--fg); font-variant-numeric: tabular-nums; }
 
 /* ---------- hero: inset panel, blueprint under, shipped product painted on by the pointer ---------- */
@@ -110,6 +111,9 @@ html.intro .loader {
 .art-rent { background: radial-gradient(80% 60% at 20% 30%, rgba(75, 134, 245, 0.55), transparent 70%), radial-gradient(60% 50% at 85% 10%, rgba(134, 178, 255, 0.25), transparent 70%), #0b1220; }
 .art-mcp { background: radial-gradient(70% 70% at 90% 0%, rgba(75, 134, 245, 0.45), transparent 70%), repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.04) 0 1px, transparent 1px 28px), #0d0d12; }
 .art-opt { background: radial-gradient(65% 65% at 85% 10%, rgba(255, 196, 61, 0.28), transparent 70%), repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.035) 0 1px, transparent 1px 24px), repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.035) 0 1px, transparent 1px 24px), #0d0d12; }
+.art-stoop { background: radial-gradient(70% 60% at 85% 10%, rgba(214, 84, 40, 0.42), transparent 70%), radial-gradient(50% 50% at 10% 95%, rgba(134, 178, 255, 0.14), transparent 70%), #14100e; }
+.after-grid { margin-top: 28px; font-size: 15px; }
+.after-grid a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
 .art-isp { background: repeating-radial-gradient(circle at 80% 20%, rgba(134, 178, 255, 0.16) 0 1px, transparent 1px 22px), radial-gradient(60% 60% at 80% 20%, rgba(1, 105, 252, 0.35), transparent 70%), #0b0c12; }
 .wcard .spot { position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: 0; transition: opacity 0.35s;
   background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(134, 178, 255, 0.14), transparent 65%); }
