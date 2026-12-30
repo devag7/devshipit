@@ -9,7 +9,7 @@ I'm Dev Agarwalla. I build websites and web apps for property agents, agencies a
 - **Real estate websites**: Listing and search pages, enquiry capture and landing sites for property agents and agencies, easy to keep up to date. RentWise, my own site for Bangalore flats, is the one to open first. Example: https://devshipit.com/work/rentwise/
 - **Full-stack web apps**: Next.js, Node and PostgreSQL apps with sign-in, roles, live updates and admin screens, like Stoop, my team chat app. Example: https://devshipit.com/work/stoop/
 - **SaaS products**: Products with plans, trials, roles and online billing, like JantaHR, which takes subscriptions through Razorpay. Example: https://devshipit.com/work/jantahr/
-- **Android apps and AI tools**: MCP servers that let Claude, Cursor and other AI assistants use your data, and Android apps. My two MCP servers on npm have 60 tools between them. Example: https://devshipit.com/work/indian-option-mcp/
+- **Android apps and AI tools**: Connect an AI assistant like Claude to your own data, so your team can ask it questions (the technical name is an MCP server). And Android apps. Example: https://devshipit.com/work/indian-option-mcp/
 
 ## Try my work before you write
 
@@ -37,7 +37,7 @@ Yes, my own. RentWise lists flats for rent in Bangalore with search by area, siz
 
 ### Can you build an MCP server for my company?
 
-Yes. An MCP server lets Claude, Cursor and other AI assistants read your data or act in your tools. I have published two on npm, for NSE options data and for LinkedIn, and JantaHR, Stoop and this website each have one too. [Indian Option MCP case study](https://devshipit.com/work/indian-option-mcp/).
+Yes. An MCP server is the piece that connects an AI assistant such as Claude to your own software, so your team can ask it for a report or have it fill in a form, with your approval. I have published two on npm, for NSE options data and for LinkedIn, and JantaHR, Stoop and this website each have one too. [Indian Option MCP case study](https://devshipit.com/work/indian-option-mcp/).
 
 ### How much does a website or web app cost?
 

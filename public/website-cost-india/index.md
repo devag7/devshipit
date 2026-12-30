@@ -16,8 +16,10 @@ These go to the domain company, the host and the payment gateway, whoever builds
 | .com domain | ₹1,499 a year | Renewal price at Hostinger, same date. [Zoutons](https://zoutons.com/news/hostinger-domain-price-india-2026) |
 | Hosting, a site with no database | ₹0 | Cloudflare's free plan serves static files without a limit. Its paid plan starts at $5 a month. [Cloudflare](https://developers.cloudflare.com/workers/platform/pricing/) |
 | Hosting, shared | ₹2,000 to ₹5,000 a year | The usual home for a WordPress site. [Hostinger](https://www.hostinger.com/in/tutorials/website-cost) |
+| SSL certificate (the padlock) | ₹0 | Included in Cloudflare's free plan. Check the quote if someone lists it as a yearly charge. [Cloudflare](https://developers.cloudflare.com/ssl/edge-certificates/universal-ssl/) |
 | Database, sign-in and photo storage | ₹0, then $25 a month | Supabase's free plan pauses a project after a week with no activity, so a live business site ends up on Pro. [Supabase](https://supabase.com/pricing) |
 | Email on your own domain | ₹540 a month per mailbox | Google Workspace Starter. [Google](https://workspace.google.com/intl/en_in/pricing?region=IN) |
+| Someone to look after it | ₹1,500 to ₹10,000 a year | Hostinger's figure for a freelancer maintaining a small site. Plain pages need very little. [Hostinger](https://www.hostinger.com/in/tutorials/website-cost) |
 | Taking payments | 2% of each payment, plus GST | Razorpay's standard rate for domestic payments, with no setup or yearly fee. [Razorpay](https://razorpay.com/blog/payment-gateway-charges-india-first-year/) |
 | Online shop on Shopify | ₹1,994 a month | Basic plan. It is ₹1,499 a month if you pay for a year. [Shopify](https://www.shopify.com/in/pricing) |
 

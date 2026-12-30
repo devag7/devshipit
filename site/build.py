@@ -349,7 +349,7 @@ ROWS = [
     ("Real estate websites", "Listing and search pages, and landing sites for property agents and agencies. RentWise is the one to open first.", "Real estate website"),
     ("Full-stack web apps", "Apps with sign-in, roles, live updates and admin screens, like Stoop, my team chat app.", "Full-stack web app"),
     ("SaaS products", "Products with plans, trials and online billing, like JantaHR.", "SaaS product"),
-    ("Android apps and AI tools", "MCP servers that let Claude, Cursor and other assistants use your data, and Android apps.", "Android app or AI tool"),
+    ("Android apps and AI tools", "Connect an AI assistant like Claude to your own data, so your team can ask it questions. And Android apps.", "Android app or AI tool"),
 ]
 STATS = [  # (value, suffix, label); every figure is on a case study or the LinkedIn profile (followers: 15,647 on 30 Dec 2026)
     ("5", "", "Products designed, built and shipped solo"),
@@ -371,7 +371,7 @@ FAQ = {
     "who": ("Who will build my project?", "Dev Agarwalla, personally. He is the founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS, shipped three MERN applications to production as a full-stack intern at Cyber Secure India, and has built and shipped five products of his own: JantaHR, RentWise, Stoop, Indian Option MCP and linkedin-mcp.", ("About Dev", "/about/")),
     "brand": ("What is DevShipIt, and how is it related to JantaHR?", "DevShipIt is the trading name of Dev Agarwalla, a full-stack developer in Bengaluru, and this is its website. JantaHR is HR and payroll software for Indian companies that DevShipIt builds and sells at jantahr.devshipit.com.", ("JantaHR case study", "/work/jantahr/")),
     "property": ("Have you built a property website before?", "Yes, my own. RentWise lists flats for rent in Bangalore with search by area, size and rent, a page for each area, listings that owners add themselves, an approval step before a listing goes live, and email alerts. It is live at rentwise.devshipit.com, so you can try it before you write.", ("RentWise case study", "/work/rentwise/")),
-    "mcp": ("Can you build an MCP server for my company?", "Yes. An MCP server lets Claude, Cursor and other AI assistants read your data or act in your tools. I have published two on npm, for NSE options data and for LinkedIn, and JantaHR, Stoop and this website each have one too.", ("Indian Option MCP case study", "/work/indian-option-mcp/")),
+    "mcp": ("Can you build an MCP server for my company?", "Yes. An MCP server is the piece that connects an AI assistant such as Claude to your own software, so your team can ask it for a report or have it fill in a form, with your approval. I have published two on npm, for NSE options data and for LinkedIn, and JantaHR, Stoop and this website each have one too.", ("Indian Option MCP case study", "/work/indian-option-mcp/")),
 }
 HOME_FAQ = [FAQ[k] for k in ("brand", "who", "property", "cost", "own", "time")]
 SERVICES_FAQ = [FAQ[k] for k in ("who", "property", "mcp", "cost", "time", "own", "deliver", "cancel", "stack", "reply")]
@@ -380,7 +380,7 @@ SERVICES = [
     {"slug": "real-estate-websites", "name": "Real estate websites", "summary": "Listing and search pages, enquiry capture and landing sites for property agents and agencies, easy to keep up to date. RentWise, my own site for Bangalore flats, is the one to open first.", "example": SITE + "/work/rentwise/"},
     {"slug": "full-stack-web-apps", "name": "Full-stack web apps", "summary": "Next.js, Node and PostgreSQL apps with sign-in, roles, live updates and admin screens, like Stoop, my team chat app.", "example": SITE + "/work/stoop/"},
     {"slug": "saas-products", "name": "SaaS products", "summary": "Products with plans, trials, roles and online billing, like JantaHR, which takes subscriptions through Razorpay.", "example": SITE + "/work/jantahr/"},
-    {"slug": "android-apps-and-ai-tools", "name": "Android apps and AI tools", "summary": "MCP servers that let Claude, Cursor and other AI assistants use your data, and Android apps. My two MCP servers on npm have 60 tools between them.", "example": SITE + "/work/indian-option-mcp/"},
+    {"slug": "android-apps-and-ai-tools", "name": "Android apps and AI tools", "summary": "Connect an AI assistant like Claude to your own data, so your team can ask it questions (the technical name is an MCP server). And Android apps.", "example": SITE + "/work/indian-option-mcp/"},
 ]
 STEPS = [
     ("Tell me what you need", "Email a few lines: what it is, when you need it and a rough budget. I reply within 2 working days."),
@@ -973,8 +973,10 @@ COST_ROWS = [  # (what, price, note, source name, source URL); every price was r
     (".com domain", "₹1,499 a year", "Renewal price at Hostinger, same date.", "Zoutons", "https://zoutons.com/news/hostinger-domain-price-india-2026"),
     ("Hosting, a site with no database", "₹0", "Cloudflare's free plan serves static files without a limit. Its paid plan starts at $5 a month.", "Cloudflare", "https://developers.cloudflare.com/workers/platform/pricing/"),
     ("Hosting, shared", "₹2,000 to ₹5,000 a year", "The usual home for a WordPress site.", "Hostinger", "https://www.hostinger.com/in/tutorials/website-cost"),
+    ("SSL certificate (the padlock)", "₹0", "Included in Cloudflare's free plan. Check the quote if someone lists it as a yearly charge.", "Cloudflare", "https://developers.cloudflare.com/ssl/edge-certificates/universal-ssl/"),
     ("Database, sign-in and photo storage", "₹0, then $25 a month", "Supabase's free plan pauses a project after a week with no activity, so a live business site ends up on Pro.", "Supabase", "https://supabase.com/pricing"),
     ("Email on your own domain", "₹540 a month per mailbox", "Google Workspace Starter.", "Google", "https://workspace.google.com/intl/en_in/pricing?region=IN"),
+    ("Someone to look after it", "₹1,500 to ₹10,000 a year", "Hostinger's figure for a freelancer maintaining a small site. Plain pages need very little.", "Hostinger", "https://www.hostinger.com/in/tutorials/website-cost"),
     ("Taking payments", "2% of each payment, plus GST", "Razorpay's standard rate for domestic payments, with no setup or yearly fee.", "Razorpay", "https://razorpay.com/blog/payment-gateway-charges-india-first-year/"),
     ("Online shop on Shopify", "₹1,994 a month", "Basic plan. It is ₹1,499 a month if you pay for a year.", "Shopify", "https://www.shopify.com/in/pricing"),
 ]

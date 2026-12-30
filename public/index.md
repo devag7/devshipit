@@ -54,7 +54,7 @@ A LinkedIn MCP server with 24 tools for profiles, jobs, companies, feed and inbo
 - **Real estate websites**: Listing and search pages, and landing sites for property agents and agencies. RentWise is the one to open first.
 - **Full-stack web apps**: Apps with sign-in, roles, live updates and admin screens, like Stoop, my team chat app.
 - **SaaS products**: Products with plans, trials and online billing, like JantaHR.
-- **Android apps and AI tools**: MCP servers that let Claude, Cursor and other assistants use your data, and Android apps.
+- **Android apps and AI tools**: Connect an AI assistant like Claude to your own data, so your team can ask it questions. And Android apps.
 
 How a project works, and more answers: https://devshipit.com/services/
 

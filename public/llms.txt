@@ -82,7 +82,7 @@ Use this site, or its MCP server, when the task is one of these:
 - **Who will build my project?** Dev Agarwalla, personally. He is the founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS, shipped three MERN applications to production as a full-stack intern at Cyber Secure India, and has built and shipped five products of his own: JantaHR, RentWise, Stoop, Indian Option MCP and linkedin-mcp.
 - **What is DevShipIt, and how is it related to JantaHR?** DevShipIt is the trading name of Dev Agarwalla, a full-stack developer in Bengaluru, and this is its website. JantaHR is HR and payroll software for Indian companies that DevShipIt builds and sells at jantahr.devshipit.com.
 - **Have you built a property website before?** Yes, my own. RentWise lists flats for rent in Bangalore with search by area, size and rent, a page for each area, listings that owners add themselves, an approval step before a listing goes live, and email alerts. It is live at rentwise.devshipit.com, so you can try it before you write.
-- **Can you build an MCP server for my company?** Yes. An MCP server lets Claude, Cursor and other AI assistants read your data or act in your tools. I have published two on npm, for NSE options data and for LinkedIn, and JantaHR, Stoop and this website each have one too.
+- **Can you build an MCP server for my company?** Yes. An MCP server is the piece that connects an AI assistant such as Claude to your own software, so your team can ask it for a report or have it fill in a form, with your approval. I have published two on npm, for NSE options data and for LinkedIn, and JantaHR, Stoop and this website each have one too.
 
 ## Optional
 

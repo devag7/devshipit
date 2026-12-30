@@ -169,7 +169,7 @@
     {
       "slug": "android-apps-and-ai-tools",
       "name": "Android apps and AI tools",
-      "summary": "MCP servers that let Claude, Cursor and other AI assistants use your data, and Android apps. My two MCP servers on npm have 60 tools between them.",
+      "summary": "Connect an AI assistant like Claude to your own data, so your team can ask it questions (the technical name is an MCP server). And Android apps.",
       "example": "https://devshipit.com/work/indian-option-mcp/"
     }
   ],
@@ -234,7 +234,7 @@
     },
     {
       "question": "Can you build an MCP server for my company?",
-      "answer": "Yes. An MCP server lets Claude, Cursor and other AI assistants read your data or act in your tools. I have published two on npm, for NSE options data and for LinkedIn, and JantaHR, Stoop and this website each have one too."
+      "answer": "Yes. An MCP server is the piece that connects an AI assistant such as Claude to your own software, so your team can ask it for a report or have it fill in a form, with your approval. I have published two on npm, for NSE options data and for LinkedIn, and JantaHR, Stoop and this website each have one too."
     }
   ],
   "contact": {

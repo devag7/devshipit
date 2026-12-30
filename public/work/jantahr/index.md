@@ -2,7 +2,7 @@
 
 > How I built JantaHR, open-source HR and payroll software for Indian companies: PF, ESI, TDS, professional tax and LWF every month, from free to ₹119 a seat.
 
-Open-source HR and payroll for Indian companies. It works out PF, ESI, professional tax, LWF and TDS every month and prepares the files a company uploads to the EPFO, ESIC and its bank.
+Open-source HR and payroll for Indian companies. It works out provident fund (PF), ESI, professional tax, labour welfare fund (LWF) and TDS every month, and prepares the files a company uploads to the EPFO, ESIC and its bank.
 
 [Open JantaHR](https://jantahr.devshipit.com) [Pricing](https://jantahr.devshipit.com/pricing) [Source on GitHub](https://github.com/devag7/jantahr)
 
@@ -32,7 +32,7 @@ Indian payroll is mostly rules, and they keep moving. The provident fund wage ce
 ## What I built
 
 - **Payroll engine.** Salary structures with formulas, part-month pay for people who join mid-month, loss of pay from attendance, arrears and loans. Every statutory rule links to the notification it comes from.
-- **Files ready to upload.** EPF ECR, ESI, professional tax and LWF registers, bank advice and a quarterly TDS extract, with a compliance calendar that shows each due date.
+- **Files ready to upload.** The monthly EPF return (ECR) and the ESI file for their portals, professional tax and LWF registers, a payment list for the bank and a quarterly TDS extract, with a compliance calendar that shows each due date.
 - **The rest of HR.** Leave, attendance with a location check, onboarding, exits with full and final settlement, appraisals, recruitment, expenses and a helpdesk.
 - **An Android app for employees** to check in, apply for leave and open payslips. It is in closed testing on Google Play, so it is not public yet.
 - **Privacy and security.** Two-factor sign-in, field-level encryption for PAN, Aadhaar and bank details, row-level security, and tools for the DPDP Act.

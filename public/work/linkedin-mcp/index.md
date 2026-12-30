@@ -31,7 +31,7 @@ Claude Desktop, Cursor, VS Code and Codex are covered in the [README](https://gi
 
 ## What I built
 
-- **24 tools** that return profiles, people, job and company search, feed, notifications and messages as structured JSON.
+- **24 tools** that return profiles, people, job and company search, feed, notifications and messages as structured JSON. That is version 4.5 on npm. The code on GitHub has two more, for editing your own profile, which come with the next release.
 - **No middleman.** There is no hosted service and no telemetry. Requests go out from your own signed-in Chrome page, and the session stays in a folder on your computer.
 - **Writes are off until you turn them on.** Connecting, messaging, posting, reacting and commenting each show a preview first. The approval for that preview lasts five minutes and works for that one action.
 - **Limits on every call.** Requests are queued and paced, with daily caps of 20 connections and 50 messages. It stops by itself when LinkedIn shows a security check.
