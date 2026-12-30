@@ -2,69 +2,45 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RentWise | Dev</title>
-<meta name="description" content="Case study: RentWise, a Bangalore rental platform built with Next.js, TypeScript, PostgreSQL, Redis and Socket.io.">
-<link rel="canonical" href="https://devshipit.com/work/rentwise/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#2457e6">
-<meta property="og:type" content="article">
-<meta property="og:title" content="RentWise | Dev">
-<meta property="og:description" content="Case study: RentWise, a Bangalore rental platform built with Next.js, TypeScript, PostgreSQL, Redis and Socket.io.">
-<meta property="og:url" content="https://devshipit.com/work/rentwise/">
-<link rel="stylesheet" href="/styles.css">
+<meta name="description" content="How I built RentWise, a site for renting flats in Bangalore that shows the usual rent beside every flat. Next.js on Cloudflare Workers with Supabase Postgres.">
 </head>
 <body>
-<header class="site">
-  <div class="wrap">
-    <a class="brand" href="/">dev<b>ship</b>it</a>
-    <nav aria-label="Primary">
-      <a href="/#live">Live</a>
-      <a href="/#work">Work</a>
-      <a href="/pricing/">Pricing</a>
-      <a href="/contact/">Contact</a>
-    </nav>
-  </div>
-</header>
 <main>
 <div class="wrap cs">
   <a class="back" href="/#work">&larr; All work</a>
   <h1>RentWise</h1>
-  <p class="lead">A rental platform for Bangalore that collects listings automatically, pushes updates in real time and gives each kind of user the right level of access.</p>
+  <p class="lead">Flats for rent in Bangalore, with the usual rent beside each one. You see what similar flats in the same area go for before you call the owner.</p>
   <dl class="meta">
     <div><dt>Role</dt><dd>Design and development, solo</dd></div>
-    <div><dt>Built</dt><dd>March to April 2026 (2.0)</dd></div>
-    <div><dt>Status</dt><dd>Live</dd></div>
-    <div><dt>Stack</dt><dd>Next.js, TypeScript, PostgreSQL, Redis, Socket.io, Docker, Playwright, Mapbox GL JS, Supabase</dd></div>
+    <div><dt>Built</dt><dd>March 2026 to now, redesigned in December</dd></div>
+    <div><dt>Status</dt><dd>Live at <a href="https://rentwise.devshipit.com">rentwise.devshipit.com</a></dd></div>
+    <div><dt>Price</dt><dd>Free for renters and owners</dd></div>
+    <div><dt>Stack</dt><dd>Next.js 16, TypeScript, Cloudflare Workers, Supabase (Postgres, Auth, Storage), MapLibre, Resend</dd></div>
+    <div><dt>License</dt><dd>MIT</dd></div>
   </dl>
   <div class="prose">
     <h2>The problem</h2>
-    <p>Finding a rental in Bangalore means checking several sites and refreshing them by hand. RentWise started in March 2026 as an attempt to put listings in one place and keep them fresh without manual data entry.</p>
+    <p>Half of the 2BHK flats to let in Bangalore ask between &#8377;20,000 and &#8377;40,000 a month (RentWise, 30 December 2026). A listing doesn't tell you where in that range it should sit.</p>
     <h2>What I built</h2>
     <ul>
-      <li><strong>Automated listing collection.</strong> Playwright scrapers running in Docker containers gather listings automatically.</li>
-      <li><strong>Real-time updates.</strong> Socket.io pushes changes to open sessions over WebSockets, so users see new data without reloading.</li>
-      <li><strong>Role-based access.</strong> Four roles (guest, user, landlord and admin) each see and can do different things.</li>
-      <li><strong>Maps.</strong> Mapbox GL JS powers the map views.</li>
-      <li><strong>Rent figures for the city.</strong> The <a href="https://rentwise.devshipit.com/bangalore/rent" rel="noopener">Bangalore rent page</a> shows this month's median rent for a 1BHK, 2BHK and 3BHK, the cheapest and most expensive areas, and a page for each area, all worked out from live listings.</li>
-      <li><strong>Typed end to end.</strong> The app is written in TypeScript on Next.js, with PostgreSQL (through Supabase) for data and Redis alongside it.</li>
+      <li><strong>The usual rent on every flat.</strong> Each flat is compared with others of the same size in the same area that are to let now. With fewer than three to compare, it says so and gives no verdict.</li>
+      <li><strong><a href="https://rentwise.devshipit.com/check" rel="noopener">Check a rent</a>.</strong> Type "2BHK HSR 42k" and you get the usual rent there, plus cheaper flats nearby.</li>
+      <li><strong><a href="https://rentwise.devshipit.com/bangalore/rent" rel="noopener">Rent by area</a>.</strong> A page for each area and flat size with the median rent and the usual range.</li>
+      <li><strong><a href="https://rentwise.devshipit.com/my-rent" rel="noopener">What do you pay?</a></strong> Renters add their own rent without an account. Their figures appear only once five people in the same group have answered.</li>
+      <li><strong>Owners list free.</strong> A new listing waits for approval before it goes live, tenants write to the owner directly, and there is no brokerage.</li>
+      <li><strong>Email alerts</strong> for an area, with one-click unsubscribe.</li>
     </ul>
-    <h2>RentWise 2.0</h2>
-    <p>In March and April 2026 I rebuilt the project as RentWise 2.0 and wrote it up as a university academic report, matching the exact formatting my university requires. It is the project I treat as the centerpiece of my portfolio.</p>
+    <h2>How it runs</h2>
+    <p>The site is a Next.js app on Cloudflare Workers. Supabase holds the database, sign-in and photos, and the medians are worked out in SQL so every page shows the same figure. Scheduled jobs keep listings fresh and take down flats that are gone.</p>
+    <h2>If you run a property agency</h2>
+    <p>This is the closest thing I can show you to your own site: search by area, size and rent, a page for every area that Google can index, owners adding their own flats, an approval queue and email alerts. <a href="/services/">Here is how a project with me works</a>.</p>
   </div>
   <div class="next">
-    <a class="btn primary" href="https://bit.ly/4uiOams" rel="noopener">Live demo</a>
+    <a class="btn primary" href="https://rentwise.devshipit.com" rel="noopener">Open RentWise</a>
     <a class="btn" href="https://github.com/devag7/rentwise" rel="noopener">Source on GitHub</a>
   </div>
 </div>
 </main>
-<footer class="site">
-  <div class="wrap">
-    <nav class="foot-links" aria-label="Legal">
-      <a href="/pricing/">Pricing</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/refunds/">Cancellation and refunds</a><a href="/shipping/">Shipping and delivery</a><a href="/contact/">Contact</a>
-    </nav>
-    <span>&copy; 2026 Dev Agarwalla, trading as DevShipIt &middot; Bengaluru, Karnataka, India &middot; <a href="mailto:jantahr@devshipit.com">jantahr@devshipit.com</a></span>
-  </div>
-</footer>
 </body>
 </html>

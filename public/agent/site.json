@@ -6,7 +6,7 @@
     "role": "Founder, AEOLedger",
     "current_role": "Founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS (https://aeoledger.com), since October 2026",
     "location": "Bengaluru, Karnataka, India",
-    "freelance": "MERN-stack websites and web apps for property agents and agencies in Bangalore that list properties, capture enquiries and are easy to keep up to date",
+    "freelance": "Websites and web apps for property agents, agencies and small businesses in Bangalore, SaaS products, Android apps, and MCP servers that connect AI assistants to a company's data",
     "stack": [
       "TypeScript",
       "React",
@@ -66,7 +66,7 @@
         "Razorpay",
         "Expo"
       ],
-      "summary": "HR and payroll software for Indian companies: PF, ESI, professional tax, LWF and TDS every month, filing-ready files and a compliance calendar. Open source under AGPL-3.0.",
+      "summary": "HR and payroll for Indian companies. PF, ESI, professional tax, LWF and TDS every month, files ready to upload, and every due date on a calendar. Free for small teams, open source.",
       "url": "https://jantahr.devshipit.com",
       "case_study": "https://devshipit.com/work/jantahr/",
       "source": "https://github.com/devag7/jantahr"
@@ -78,18 +78,35 @@
       "stack": [
         "Next.js",
         "TypeScript",
+        "Cloudflare Workers",
         "PostgreSQL",
-        "Redis",
-        "Socket.io",
-        "Docker",
-        "Playwright",
-        "Mapbox GL JS",
-        "Supabase"
+        "Supabase",
+        "MapLibre",
+        "Resend"
       ],
-      "summary": "Is your Bangalore rent fair? RentWise prices every listing against the median of real comparable listings, with a rent index, area pages and alerts.",
+      "summary": "Flats for rent in Bangalore, with the usual rent for similar flats beside each one. Check a rent, see rent by area, or list a flat free.",
       "url": "https://rentwise.devshipit.com",
       "case_study": "https://devshipit.com/work/rentwise/",
       "source": "https://github.com/devag7/rentwise"
+    },
+    {
+      "slug": "stoop",
+      "name": "Stoop",
+      "status": "Live, in beta",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "tRPC",
+        "Drizzle",
+        "PostgreSQL",
+        "Yjs",
+        "Cloudflare Workers",
+        "MCP"
+      ],
+      "summary": "An open-source Slack alternative: channels, threads, huddles, shared docs and an assistant that asks before it changes anything. Free to host yourself.",
+      "url": "https://stoop.devshipit.com",
+      "case_study": "https://devshipit.com/work/stoop/",
+      "source": "https://github.com/devag7/Stoop"
     },
     {
       "slug": "indian-option-mcp",
@@ -100,7 +117,7 @@
         "Node.js",
         "MCP"
       ],
-      "summary": "A free, open-source MCP server for Indian options (NSE F&O): live option chains, Greeks, 34 strategies, open interest, max pain and IV against realised volatility, inside any AI assistant.",
+      "summary": "NSE's own MCP has no option chain. This one does: live chains, Greeks, max pain, IV rank and 34 strategies in Claude, Cursor or any AI assistant. 36 tools, free and open source.",
       "url": "https://www.npmjs.com/package/indian-option-mcp",
       "case_study": "https://devshipit.com/work/indian-option-mcp/",
       "source": "https://github.com/devag7/Indian-Option-MCP"
@@ -114,7 +131,7 @@
         "Node.js",
         "MCP"
       ],
-      "summary": "A 24-tool LinkedIn integration for AI assistants, with a built-in safety layer and gated writes.",
+      "summary": "A LinkedIn MCP server with 24 tools for profiles, jobs, companies, feed and inbox. It runs on your own computer, and writes stay off until you turn them on.",
       "url": "https://www.npmjs.com/package/linkedin-mcp-tools",
       "case_study": "https://devshipit.com/work/linkedin-mcp/",
       "source": "https://github.com/devag7/linkedin-mcp"
@@ -122,11 +139,11 @@
     {
       "slug": "isp-evidence",
       "name": "ISP Evidence",
-      "status": "In testing",
+      "status": "Not released",
       "stack": [
         "Android"
       ],
-      "summary": "An Android app that logs connection drops, latency and jitter, then exports a PDF report you can attach to an ISP complaint.",
+      "summary": "An Android app that logs connection drops, latency and jitter, then exports a PDF report for an ISP complaint. Built and tested, never released.",
       "case_study": "https://devshipit.com/work/isp-evidence/"
     }
   ],
@@ -134,26 +151,26 @@
     {
       "slug": "real-estate-websites",
       "name": "Real estate websites",
-      "summary": "Listing and search pages, enquiry capture and landing sites for property agents and agencies, easy to keep up to date.",
+      "summary": "Listing and search pages, enquiry capture and landing sites for property agents and agencies, easy to keep up to date. RentWise, my own site for Bangalore flats, is the one to open first.",
       "example": "https://devshipit.com/work/rentwise/"
     },
     {
       "slug": "full-stack-web-apps",
       "name": "Full-stack web apps",
-      "summary": "Next.js, Node and PostgreSQL apps with real-time updates and map search, like RentWise.",
-      "example": "https://devshipit.com/work/rentwise/"
+      "summary": "Next.js, Node and PostgreSQL apps with sign-in, roles, live updates and admin screens, like Stoop, my team chat app.",
+      "example": "https://devshipit.com/work/stoop/"
     },
     {
       "slug": "saas-products",
       "name": "SaaS products",
-      "summary": "Subscription products with plans, roles and compliance, like JantaHR.",
+      "summary": "Products with plans, trials, roles and online billing, like JantaHR, which takes subscriptions through Razorpay.",
       "example": "https://devshipit.com/work/jantahr/"
     },
     {
       "slug": "android-apps-and-ai-tools",
       "name": "Android apps and AI tools",
-      "summary": "Background apps that export reports, and MCP servers that connect AI assistants to your tools.",
-      "example": "https://devshipit.com/work/linkedin-mcp/"
+      "summary": "MCP servers that let Claude, Cursor and other AI assistants use your data, and Android apps. My two MCP servers on npm have 60 tools between them.",
+      "example": "https://devshipit.com/work/indian-option-mcp/"
     }
   ],
   "process": [
@@ -177,7 +194,7 @@
   "faq": [
     {
       "question": "How much does a website or web app cost?",
-      "answer": "Every project is priced by a written quote with the scope, price and delivery dates, agreed before any work starts, and you pay only the amounts in that quote. Write to hello@devshipit.com with what you need, when you need it and a rough budget."
+      "answer": "Every project is priced by a written quote with the scope, price and delivery dates, agreed before any work starts, and you pay only the amounts in that quote. Write to hello@devshipit.com with what you need, when you need it and a rough budget. Domain, hosting and email are separate, and their public prices are on this site."
     },
     {
       "question": "How long does a project take?",
@@ -197,7 +214,7 @@
     },
     {
       "question": "What do you build with?",
-      "answer": "TypeScript, React, Next.js, Node.js, NestJS, Express, PostgreSQL, MongoDB, Redis, Supabase, Docker and Socket.IO. Websites for property agents are usually built on the MERN stack."
+      "answer": "TypeScript, React, Next.js, Node.js, NestJS, Express, PostgreSQL, MongoDB, Redis, Supabase, Docker and Socket.IO. My newer products run on Next.js and PostgreSQL. The apps I shipped as an intern were MERN: MongoDB, Express, React and Node.js."
     },
     {
       "question": "How quickly do you reply?",
@@ -205,11 +222,19 @@
     },
     {
       "question": "Who will build my project?",
-      "answer": "Dev Agarwalla, personally. He is the founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS, shipped three MERN applications to production as a full-stack intern at Cyber Secure India, and has built and shipped five products of his own."
+      "answer": "Dev Agarwalla, personally. He is the founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS, shipped three MERN applications to production as a full-stack intern at Cyber Secure India, and has built and shipped five products of his own: JantaHR, RentWise, Stoop, Indian Option MCP and linkedin-mcp."
     },
     {
       "question": "What is DevShipIt, and how is it related to JantaHR?",
       "answer": "DevShipIt is the trading name of Dev Agarwalla, a full-stack developer in Bengaluru, and this is its website. JantaHR is HR and payroll software for Indian companies that DevShipIt builds and sells at jantahr.devshipit.com."
+    },
+    {
+      "question": "Have you built a property website before?",
+      "answer": "Yes, my own. RentWise lists flats for rent in Bangalore with search by area, size and rent, a page for each area, listings that owners add themselves, an approval step before a listing goes live, and email alerts. It is live at rentwise.devshipit.com, so you can try it before you write."
+    },
+    {
+      "question": "Can you build an MCP server for my company?",
+      "answer": "Yes. An MCP server lets Claude, Cursor and other AI assistants read your data or act in your tools. I have published two on npm, for NSE options data and for LinkedIn, and JantaHR, Stoop and this website each have one too."
     }
   ],
   "contact": {
@@ -221,18 +246,18 @@
   "pages": [
     {
       "path": "/",
-      "title": "DevShipIt | Dev Agarwalla, full-stack developer in Bengaluru",
-      "description": "DevShipIt is Dev Agarwalla, a freelance full-stack developer in Bengaluru: websites and web apps for clients, JantaHR HR and payroll software, and case studies."
+      "title": "DevShipIt | Dev Agarwalla, freelance full-stack developer, Bangalore",
+      "description": "Dev Agarwalla is a freelance full-stack developer in Bangalore. He built JantaHR, RentWise, Stoop and two MCP servers, and builds websites and web apps for clients."
     },
     {
       "path": "/work/",
       "title": "Work and case studies by Dev Agarwalla | DevShipIt",
-      "description": "Case studies of the products Dev Agarwalla has shipped as DevShipIt: JantaHR, RentWise, Indian Option MCP, linkedin-mcp and ISP Evidence, with stack and links."
+      "description": "Five products Dev Agarwalla built and runs: JantaHR payroll, RentWise flat rentals, Stoop team chat, and two MCP servers. What each does, its stack and its source."
     },
     {
       "path": "/services/",
-      "title": "Freelance web development in Bengaluru | DevShipIt",
-      "description": "Websites and web apps for property agents, agencies and small businesses in Bengaluru, built by Dev Agarwalla at DevShipIt, priced by a written quote first."
+      "title": "Freelance web developer in Bangalore, Dev Agarwalla | DevShipIt",
+      "description": "Dev Agarwalla, freelance web developer in Bangalore: websites for property agents, web apps, SaaS and MCP servers, with a written quote before work starts."
     },
     {
       "path": "/about/",
@@ -270,29 +295,39 @@
       "description": "Email Dev Agarwalla at DevShipIt about a freelance website or web app in Bengaluru, or reach JantaHR support. Replies within 2 working days."
     },
     {
+      "path": "/website-cost-india/",
+      "title": "Website cost in India: what you pay to build and run one | DevShipIt",
+      "description": "What a website costs in India, line by line: domain, hosting, database, email and payment fees, each with its public price, date and source, and what moves a quote."
+    },
+    {
       "path": "/work/jantahr/",
-      "title": "JantaHR case study: Indian HR and payroll SaaS | DevShipIt",
-      "description": "Case study: JantaHR, open-source HR and payroll for Indian companies, built with NestJS, Next.js, Supabase and Razorpay."
+      "title": "JantaHR case study: open-source HR and payroll, India | DevShipIt",
+      "description": "How I built JantaHR, open-source HR and payroll software for Indian companies: PF, ESI, TDS, professional tax and LWF every month, from free to ₹119 a seat."
     },
     {
       "path": "/work/rentwise/",
-      "title": "RentWise case study: Bangalore rental platform | DevShipIt",
-      "description": "Case study: RentWise, a Bangalore rental platform built with Next.js, TypeScript, PostgreSQL, Redis and Socket.io."
+      "title": "RentWise case study: a Bangalore flat rental site | DevShipIt",
+      "description": "How I built RentWise, a site for renting flats in Bangalore that shows the usual rent beside every flat. Next.js on Cloudflare Workers with Supabase Postgres."
+    },
+    {
+      "path": "/work/stoop/",
+      "title": "Stoop: an open-source Slack alternative, case study | DevShipIt",
+      "description": "How I built Stoop, an open-source Slack alternative: channels, threads, huddles, shared docs and an assistant Claude can use. Free to self-host, Apache-2.0."
     },
     {
       "path": "/work/indian-option-mcp/",
-      "title": "Indian Option MCP case study: NSE options server | DevShipIt",
-      "description": "Case study: Indian Option MCP, a free, open-source MCP server that puts live NSE option chains, Greeks, 34 strategies and IV analysis inside AI assistants."
+      "title": "NSE option chain MCP server: Indian Option MCP | DevShipIt",
+      "description": "An NSE option chain MCP server for Claude, Cursor and other AI assistants: live chains, Greeks, max pain, IV rank and 34 strategies. Free, open source, no API key."
     },
     {
       "path": "/work/linkedin-mcp/",
-      "title": "linkedin-mcp case study: LinkedIn MCP server | DevShipIt",
-      "description": "Case study: linkedin-mcp, a 24-tool LinkedIn integration for AI assistants with a built-in safety layer, open source and published on npm as linkedin-mcp-tools."
+      "title": "LinkedIn MCP server for Claude and Cursor: linkedin-mcp | DevShipIt",
+      "description": "A LinkedIn MCP server for Claude, Cursor and Codex: 24 tools for profiles, jobs, companies, feed and inbox. Runs on your computer, writes off by default. MIT."
     },
     {
       "path": "/work/isp-evidence/",
-      "title": "ISP Evidence case study: Android network logger | DevShipIt",
-      "description": "Case study: ISP Evidence, an Android app that logs connection drops, latency and jitter and exports a PDF report for ISP complaints."
+      "title": "ISP Evidence case study: Android internet drop logger | DevShipIt",
+      "description": "ISP Evidence, an Android app I built that logs internet drops, latency and jitter and exports a PDF for a complaint to your provider. Not released."
     },
     {
       "path": "/developers/",

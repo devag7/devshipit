@@ -3,36 +3,52 @@
 <head>
 <meta charset="utf-8">
 <title>Indian Option MCP | Dev</title>
-<meta name="description" content="Case study: Indian Option MCP, a free, open-source MCP server that puts live NSE option chains, Greeks, 34 strategies and IV analysis inside AI assistants.">
+<meta name="description" content="An NSE option chain MCP server for Claude, Cursor and other AI assistants: live chains, Greeks, max pain, IV rank and 34 strategies. Free, open source, no API key.">
 </head>
 <body>
 <main>
 <div class="wrap cs">
   <a class="back" href="/#work">&larr; All work</a>
   <h1>Indian Option MCP</h1>
-  <p class="lead">An options desk for NSE F&amp;O inside your AI assistant: live option chains, Greeks, 34 strategies, open interest and implied against realised volatility, asked for in plain English. Free, open source and with no API key.</p>
+  <p class="lead">An MCP server that gives Claude, Cursor or any AI assistant the NSE option chain. Ask for max pain, Greeks, IV rank or a priced iron condor in plain English. Free, with no API key and no broker account.</p>
   <dl class="meta">
     <div><dt>Role</dt><dd>Design, development and publishing, solo</dd></div>
-    <div><dt>Built</dt><dd>June 2026, version 1.3 in December 2026</dd></div>
-    <div><dt>Status</dt><dd>Published on npm</dd></div>
+    <div><dt>Built</dt><dd>June 2026 to now, version 1.7 in December</dd></div>
+    <div><dt>Status</dt><dd>Published on npm, MCP Registry and Glama</dd></div>
     <div><dt>Package</dt><dd>indian-option-mcp</dd></div>
     <div><dt>Stack</dt><dd>TypeScript, Node.js, MCP</dd></div>
     <div><dt>License</dt><dd>MIT</dd></div>
   </dl>
   <div class="prose">
-    <h2>The problem</h2>
-    <p>Options traders in India juggle a broker terminal, an analytics platform, a spreadsheet and a Black-Scholes calculator to answer simple questions such as whether NIFTY options are cheap today or where open interest puts support. AI assistants could answer these in one sentence, but they have no reliable way to read Indian derivatives data, and the usual NSE scrapers break after market hours, after an API change or on any network NSE blocks.</p>
-    <h2>What I built</h2>
+    <h2>Install</h2>
+    <p>You need Node.js 20 or newer. For Claude Code:</p>
+    <p><code>claude mcp add indian-options -- npx -y indian-option-mcp</code></p>
+    <p>For Claude Desktop, Cursor, VS Code and other clients, the config to paste is in the <a href="https://github.com/devag7/Indian-Option-MCP#readme" rel="noopener">README</a>. Then ask "Show me the NIFTY option chain".</p>
+    <h2>NSE has its own MCP. It has no option chain.</h2>
+    <p>I checked both of NSE's MCP servers on 30 December 2026.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th scope="col">What you ask for</th><th scope="col">NSE's two servers</th><th scope="col">Indian Option MCP</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Tools</th><td>43</td><td>36</td></tr>
+        <tr><th scope="row">Share and index prices, gainers, losers</th><td>Yes</td><td>Spot prices only</td></tr>
+        <tr><th scope="row">Option chain, strikes and expiries</th><td>No</td><td>Yes</td></tr>
+        <tr><th scope="row">Greeks and implied volatility</th><td>No</td><td>Yes</td></tr>
+        <tr><th scope="row">Open interest, max pain, PCR</th><td>No</td><td>Yes</td></tr>
+        <tr><th scope="row">Strategy payoffs</th><td>No</td><td>34 strategies, plus your own legs</td></tr>
+      </tbody>
+    </table></div>
+    <p>For cash market prices, use NSE's. For F&amp;O, use this one. They work side by side.</p>
+    <h2>What it does</h2>
     <ul>
-      <li><strong>33 tools</strong> for option chains, expiries, Greeks and implied volatility, payoff and probability of profit, position sizing, margin estimates, open interest, max pain, IV rank, futures basis and rollover, and FII and DII positioning.</li>
-      <li><strong>34 ready strategies</strong>, from covered calls to iron condors, priced leg by leg from the live chain with max profit, max loss and breakevens, plus custom multi-leg positions.</li>
-      <li><strong>Four data sources with automatic fallback</strong>: NSE's current option chain API, the legacy API, the live derivatives feed and finally the official end-of-day F&amp;O bhavcopy, so the server always answers and says plainly when data is end of day.</li>
-      <li><strong>Consistent implied volatility after hours</strong>, solved against the put-call parity level implied by the options themselves, because NSE closing prices are 30-minute averages that disagree with the index close on trending days.</li>
-      <li><strong>Current market rules</strong>: Tuesday expiries for NIFTY since September 2025, a verified holiday calendar and the revised index lot sizes, all covered by tests in CI.</li>
-      <li><strong>One-line install</strong> with <code>npx indian-option-mcp</code> in Claude, Cursor, VS Code or any MCP client, released to npm with trusted publishing from GitHub Actions.</li>
+      <li><strong>36 tools</strong> for chains, expiries, Greeks, payoffs, position sizing, margin estimates, open interest, max pain, IV rank, futures basis and rollover, gamma exposure, and FII and DII positions.</li>
+      <li><strong>34 strategies</strong> priced leg by leg from the live chain, with max profit, max loss and breakevens, before and after trading costs such as STT and stamp duty.</li>
+      <li><strong>Your own positions.</strong> Paste an export from Kite, Upstox, Dhan or Angel One and get profit and loss per leg with net Greeks.</li>
+      <li><strong>It answers when NSE blocks you.</strong> The server tries four NSE sources in order. The last is the official end-of-day file, which works from any network, and the reply says when data is end of day.</li>
+      <li><strong>SENSEX and BANKEX</strong> chains from BSE's end-of-day file.</li>
+      <li><strong>Current rules.</strong> Tuesday NIFTY expiries, revised lot sizes and the 2027 holiday list, all covered by tests.</li>
     </ul>
-    <h2>Result</h2>
-    <p>The most starred and most forked of my open-source projects, and listed on Glama, the MCP server directory.</p>
+    <h2>Before you trade on it</h2>
+    <p>This is a calculator and a data reader, and it is not investment advice. It cannot place orders. The data comes from NSE's public website and can be late, incomplete or blocked, so check the price with your broker.</p>
   </div>
   <div class="next">
     <a class="btn primary" href="https://github.com/devag7/Indian-Option-MCP" rel="noopener">Source on GitHub</a>

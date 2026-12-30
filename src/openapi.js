@@ -63,7 +63,7 @@ export const openapi = {
         operationId: "getProfile",
         tags: ["About"],
         summary: "Dev Agarwalla's profile",
-        description: "Returns who Dev Agarwalla is: role, current employer, location, work experience, the freelance work he takes on, and the technologies he works with. Use it to answer 'who is behind DevShipIt' or 'who would build my project'.",
+        description: "Returns who Dev Agarwalla is: role, location, work experience, the freelance work he takes on, and the technologies he works with. Use it to answer 'who is behind DevShipIt' or 'who would build my project'.",
         responses: { 200: jsonOk("The profile.", ref("Profile")), 503: problemRef("Unavailable"), "4XX": problemRef("ClientError"), default: problemRef("Problem") },
       },
     },
@@ -72,7 +72,7 @@ export const openapi = {
         operationId: "listProjects",
         tags: ["Work"],
         summary: "List products and case studies",
-        description: "Lists every product Dev has built (JantaHR, RentWise, Indian Option MCP, linkedin-mcp, ISP Evidence) with its slug, status, one-line summary and links to the live product, source code and case study.",
+        description: "Lists every product Dev has built (JantaHR, RentWise, Stoop, Indian Option MCP, linkedin-mcp, ISP Evidence) with its slug, status, one-line summary and links to the live product, source code and case study.",
         responses: {
           200: jsonOk("All projects.", { type: "object", required: ["projects"], properties: { projects: { type: "array", items: ref("Project") } } }),
           503: problemRef("Unavailable"),
@@ -89,7 +89,7 @@ export const openapi = {
         parameters: [{
           name: "slug", in: "path", required: true,
           description: "Project slug: lowercase letters, digits and hyphens.",
-          schema: { type: "string", pattern: "^[a-z0-9-]{1,40}$", examples: ["jantahr", "rentwise", "indian-option-mcp", "linkedin-mcp", "isp-evidence"] },
+          schema: { type: "string", pattern: "^[a-z0-9-]{1,40}$", examples: ["jantahr", "rentwise", "stoop", "indian-option-mcp", "linkedin-mcp", "isp-evidence"] },
         }],
         responses: {
           200: jsonOk("The project.", ref("Project")),
@@ -192,7 +192,7 @@ export const openapi = {
           site: uri("Website."),
           role: str("Current role."),
           location: str("City, state and country."),
-          current_role: str("Current job and employer."),
+          current_role: str("What Dev does now."),
           experience: {
             type: "array",
             description: "Work history, most recent first.",

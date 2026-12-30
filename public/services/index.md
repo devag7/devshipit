@@ -1,15 +1,22 @@
-# Freelance web development in Bengaluru
+# Freelance web developer in Bangalore
 
-> Websites and web apps for property agents, agencies and small businesses in Bengaluru, built by Dev Agarwalla at DevShipIt, priced by a written quote first.
+> Dev Agarwalla, freelance web developer in Bangalore: websites for property agents, web apps, SaaS and MCP servers, with a written quote before work starts.
 
-I build websites and web apps for property agents, agencies and small businesses: sites that list properties, capture enquiries and are easy to keep up to date. Every project is priced by a written quote before work starts.
+I'm Dev Agarwalla. I build websites and web apps for property agents, agencies and small businesses. You talk to the person who writes the code, and you get a written quote before any work starts.
 
 ## What I can build for you
 
-- **Real estate websites**: Listing and search pages, enquiry capture and landing sites for property agents and agencies, easy to keep up to date. Example: https://devshipit.com/work/rentwise/
-- **Full-stack web apps**: Next.js, Node and PostgreSQL apps with real-time updates and map search, like RentWise. Example: https://devshipit.com/work/rentwise/
-- **SaaS products**: Subscription products with plans, roles and compliance, like JantaHR. Example: https://devshipit.com/work/jantahr/
-- **Android apps and AI tools**: Background apps that export reports, and MCP servers that connect AI assistants to your tools. Example: https://devshipit.com/work/linkedin-mcp/
+- **Real estate websites**: Listing and search pages, enquiry capture and landing sites for property agents and agencies, easy to keep up to date. RentWise, my own site for Bangalore flats, is the one to open first. Example: https://devshipit.com/work/rentwise/
+- **Full-stack web apps**: Next.js, Node and PostgreSQL apps with sign-in, roles, live updates and admin screens, like Stoop, my team chat app. Example: https://devshipit.com/work/stoop/
+- **SaaS products**: Products with plans, trials, roles and online billing, like JantaHR, which takes subscriptions through Razorpay. Example: https://devshipit.com/work/jantahr/
+- **Android apps and AI tools**: MCP servers that let Claude, Cursor and other AI assistants use your data, and Android apps. My two MCP servers on npm have 60 tools between them. Example: https://devshipit.com/work/indian-option-mcp/
+
+## Try my work before you write
+
+- **For a property site**: Search flats by area, size and rent on RentWise, open the rent page for one area, and see how an owner adds a flat. [RentWise case study](https://devshipit.com/work/rentwise/)
+- **For a business system**: JantaHR runs payroll, leave and attendance with six user roles, and bills its customers through Razorpay. The free plan needs no card. [JantaHR case study](https://devshipit.com/work/jantahr/)
+- **For something people use together**: Stoop has live channels, calls and documents several people edit at once. [Stoop case study](https://devshipit.com/work/stoop/)
+- **For AI tools**: Indian Option MCP puts the NSE option chain inside Claude. It installs with one line. [Indian Option MCP case study](https://devshipit.com/work/indian-option-mcp/)
 
 ## How a project works
 
@@ -22,11 +29,19 @@ I build websites and web apps for property agents, agencies and small businesses
 
 ### Who will build my project?
 
-Dev Agarwalla, personally. He is the founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS, shipped three MERN applications to production as a full-stack intern at Cyber Secure India, and has built and shipped five products of his own. [About Dev](https://devshipit.com/about/).
+Dev Agarwalla, personally. He is the founder of AEOLedger, an answer engine optimization (AEO) agency for B2B SaaS, shipped three MERN applications to production as a full-stack intern at Cyber Secure India, and has built and shipped five products of his own: JantaHR, RentWise, Stoop, Indian Option MCP and linkedin-mcp. [About Dev](https://devshipit.com/about/).
+
+### Have you built a property website before?
+
+Yes, my own. RentWise lists flats for rent in Bangalore with search by area, size and rent, a page for each area, listings that owners add themselves, an approval step before a listing goes live, and email alerts. It is live at rentwise.devshipit.com, so you can try it before you write. [RentWise case study](https://devshipit.com/work/rentwise/).
+
+### Can you build an MCP server for my company?
+
+Yes. An MCP server lets Claude, Cursor and other AI assistants read your data or act in your tools. I have published two on npm, for NSE options data and for LinkedIn, and JantaHR, Stoop and this website each have one too. [Indian Option MCP case study](https://devshipit.com/work/indian-option-mcp/).
 
 ### How much does a website or web app cost?
 
-Every project is priced by a written quote with the scope, price and delivery dates, agreed before any work starts, and you pay only the amounts in that quote. Write to hello@devshipit.com with what you need, when you need it and a rough budget. [See pricing](https://devshipit.com/pricing/).
+Every project is priced by a written quote with the scope, price and delivery dates, agreed before any work starts, and you pay only the amounts in that quote. Write to hello@devshipit.com with what you need, when you need it and a rough budget. Domain, hosting and email are separate, and their public prices are on this site. [What a website costs to run in India](https://devshipit.com/website-cost-india/).
 
 ### How long does a project take?
 
@@ -46,7 +61,7 @@ Cancellation and refund terms for a project, including any advance, are written 
 
 ### What do you build with?
 
-TypeScript, React, Next.js, Node.js, NestJS, Express, PostgreSQL, MongoDB, Redis, Supabase, Docker and Socket.IO. Websites for property agents are usually built on the MERN stack.
+TypeScript, React, Next.js, Node.js, NestJS, Express, PostgreSQL, MongoDB, Redis, Supabase, Docker and Socket.IO. My newer products run on Next.js and PostgreSQL. The apps I shipped as an intern were MERN: MongoDB, Express, React and Node.js.
 
 ### How quickly do you reply?
 

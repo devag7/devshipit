@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Indian Option MCP case study: NSE options server | DevShipIt</title>
-<meta name="description" content="Case study: Indian Option MCP, a free, open-source MCP server that puts live NSE option chains, Greeks, 34 strategies and IV analysis inside AI assistants.">
+<title>NSE option chain MCP server: Indian Option MCP | DevShipIt</title>
+<meta name="description" content="An NSE option chain MCP server for Claude, Cursor and other AI assistants: live chains, Greeks, max pain, IV rank and 34 strategies. Free, open source, no API key.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://devshipit.com/work/indian-option-mcp/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -18,15 +18,15 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DevShipIt">
 <meta property="og:locale" content="en_IN">
-<meta property="og:title" content="Indian Option MCP case study | DevShipIt">
-<meta property="og:description" content="Case study: Indian Option MCP, a free, open-source MCP server that puts live NSE option chains, Greeks, 34 strategies and IV analysis inside AI assistants.">
+<meta property="og:title" content="NSE option chain MCP server: Indian Option MCP | DevShipIt">
+<meta property="og:description" content="An NSE option chain MCP server for Claude, Cursor and other AI assistants: live chains, Greeks, max pain, IV rank and 34 strategies. Free, open source, no API key.">
 <meta property="og:url" content="https://devshipit.com/work/indian-option-mcp/">
-<meta property="og:image" content="https://devshipit.com/assets/img/og.png">
+<meta property="og:image" content="https://devshipit.com/assets/img/og-indian-option-mcp.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://devshipit.com/work/indian-option-mcp/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://devshipit.com/"},{"@type":"ListItem","position":2,"name":"Work","item":"https://devshipit.com/work/"},{"@type":"ListItem","position":3,"name":"Indian Option MCP","item":"https://devshipit.com/work/indian-option-mcp/"}]},{"@type":"SoftwareApplication","@id":"https://devshipit.com/work/indian-option-mcp/#product","name":"Indian Option MCP","description":"A free, open-source MCP server for Indian options (NSE F&O): live option chains, Greeks, 34 strategies, open interest, max pain and IV against realised volatility, inside any AI assistant.","author":{"@id":"https://me.devshipit.com/#person"},"publisher":{"@id":"https://devshipit.com/#business"},"mainEntityOfPage":"https://devshipit.com/work/indian-option-mcp/","sameAs":["https://github.com/devag7/Indian-Option-MCP"],"url":"https://www.npmjs.com/package/indian-option-mcp","applicationCategory":"DeveloperApplication","operatingSystem":"Node.js","isAccessibleForFree":true}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://devshipit.com/work/indian-option-mcp/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://devshipit.com/"},{"@type":"ListItem","position":2,"name":"Work","item":"https://devshipit.com/work/"},{"@type":"ListItem","position":3,"name":"Indian Option MCP","item":"https://devshipit.com/work/indian-option-mcp/"}]},{"@type":"SoftwareApplication","@id":"https://devshipit.com/work/indian-option-mcp/#product","name":"Indian Option MCP","description":"NSE's own MCP has no option chain. This one does: live chains, Greeks, max pain, IV rank and 34 strategies in Claude, Cursor or any AI assistant. 36 tools, free and open source.","author":{"@id":"https://me.devshipit.com/#person"},"publisher":{"@id":"https://devshipit.com/#business"},"mainEntityOfPage":"https://devshipit.com/work/indian-option-mcp/","sameAs":["https://github.com/devag7/Indian-Option-MCP"],"url":"https://www.npmjs.com/package/indian-option-mcp","applicationCategory":"DeveloperApplication","operatingSystem":"Windows, macOS, Linux","softwareRequirements":"Node.js 20 or newer","isAccessibleForFree":true,"license":"https://opensource.org/license/mit"},{"@type":"FAQPage","@id":"https://devshipit.com/work/indian-option-mcp/#faq","mainEntity":[{"@type":"Question","name":"Does NSE have an MCP server?","acceptedAnswer":{"@type":"Answer","text":"Yes, two. They cover the cash market: live share and index prices, gainers and losers, and end-of-day history. When I checked on 30 December 2026, neither had an option chain, open interest or Greeks. Indian Option MCP covers those."}},{"@type":"Question","name":"Do I need a broker account or an API key?","acceptedAnswer":{"@type":"Answer","text":"No. It reads NSE's public data. If you have a Zerodha Kite Connect key you can add it as an extra data source, and that is optional."}},{"@type":"Question","name":"How is it different from Zerodha's Kite MCP?","acceptedAnswer":{"@type":"Answer","text":"Kite MCP connects an assistant to your Zerodha account. Indian Option MCP works without any account and is built for analysis: IV rank, max pain, gamma exposure, strategy payoffs. You can run both."}},{"@type":"Question","name":"Does it work after market hours?","acceptedAnswer":{"@type":"Answer","text":"Yes. When the live NSE pages are closed or blocked, it uses the official end-of-day F&O file from the last session and says so in the answer."}},{"@type":"Question","name":"Which AI assistants does it work with?","acceptedAnswer":{"@type":"Answer","text":"Any MCP client: Claude Code, Claude Desktop, Cursor, VS Code and others. It installs from npm with one line."}}]}]}</script>
 <link rel="alternate" type="text/markdown" href="https://devshipit.com/work/indian-option-mcp/index.md" title="This page as Markdown">
 </head>
 <body>
@@ -41,30 +41,54 @@
 <section class="page-head">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/work/">Work</a></li><li aria-current="page">Indian Option MCP</li></ol></nav>
-    <h1>Indian Option MCP</h1>
-    <p class="lead">An options desk for NSE F&amp;O inside your AI assistant: live option chains, Greeks, 34 strategies, open interest and implied against realised volatility, asked for in plain English. Free, open source and with no API key.</p>
+    <h1>Indian Option MCP: <span class="tone">an NSE option chain MCP server</span></h1>
+    <p class="lead">An MCP server that gives Claude, Cursor or any AI assistant the NSE option chain. Ask for max pain, Greeks, IV rank or a priced iron condor in plain English. Free, with no API key and no broker account.</p>
     <div class="btns"><a class="btn" href="https://github.com/devag7/Indian-Option-MCP" rel="noopener">Source on GitHub</a><a class="btn ghost" href="https://www.npmjs.com/package/indian-option-mcp" rel="noopener">View on npm</a></div>
   </div>
 </section>
 <section class="doc">
   <div class="wrap">
-    <div class="card meta-card"><dl class="meta"><div><dt>Role</dt><dd>Design, development and publishing, solo</dd></div><div><dt>Built</dt><dd>June 2026, version 1.3 in December 2026</dd></div><div><dt>Status</dt><dd>Published on npm</dd></div><div><dt>Package</dt><dd>indian-option-mcp</dd></div><div><dt>Stack</dt><dd>TypeScript, Node.js, MCP</dd></div><div><dt>License</dt><dd>MIT</dd></div></dl></div>
-    
+    <div class="card meta-card"><dl class="meta"><div><dt>Role</dt><dd>Design, development and publishing, solo</dd></div><div><dt>Built</dt><dd>June 2026 to now, version 1.7 in December</dd></div><div><dt>Status</dt><dd>Published on npm, MCP Registry and Glama</dd></div><div><dt>Package</dt><dd>indian-option-mcp</dd></div><div><dt>Stack</dt><dd>TypeScript, Node.js, MCP</dd></div><div><dt>License</dt><dd>MIT</dd></div></dl></div>
+    <div class="gallery">
+  <figure class="wide"><img src="/assets/img/indian-option-mcp-chain.webp" width="1400" height="700" fetchpriority="high" decoding="async" alt="Part of a live NIFTY option chain from Indian Option MCP with ATM IV, realised volatility and India VIX" class="shot"><figcaption>Part of the live NIFTY chain on 2 December 2026, 10:29 AM IST.</figcaption></figure>
+</div>
     <div class="doc-in doc-prose"><div class="prose">
-<h2>The problem</h2>
-    <p>Options traders in India juggle a broker terminal, an analytics platform, a spreadsheet and a Black-Scholes calculator to answer simple questions such as whether NIFTY options are cheap today or where open interest puts support. AI assistants could answer these in one sentence, but they have no reliable way to read Indian derivatives data, and the usual NSE scrapers break after market hours, after an API change or on any network NSE blocks.</p>
-    <h2>What I built</h2>
+<h2>Install</h2>
+    <p>You need Node.js 20 or newer. For Claude Code:</p>
+    <p><code>claude mcp add indian-options -- npx -y indian-option-mcp</code></p>
+    <p>For Claude Desktop, Cursor, VS Code and other clients, the config to paste is in the <a href="https://github.com/devag7/Indian-Option-MCP#readme" rel="noopener">README</a>. Then ask "Show me the NIFTY option chain".</p>
+    <h2>NSE has its own MCP. It has no option chain.</h2>
+    <p>I checked both of NSE's MCP servers on 30 December 2026.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th scope="col">What you ask for</th><th scope="col">NSE's two servers</th><th scope="col">Indian Option MCP</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Tools</th><td>43</td><td>36</td></tr>
+        <tr><th scope="row">Share and index prices, gainers, losers</th><td>Yes</td><td>Spot prices only</td></tr>
+        <tr><th scope="row">Option chain, strikes and expiries</th><td>No</td><td>Yes</td></tr>
+        <tr><th scope="row">Greeks and implied volatility</th><td>No</td><td>Yes</td></tr>
+        <tr><th scope="row">Open interest, max pain, PCR</th><td>No</td><td>Yes</td></tr>
+        <tr><th scope="row">Strategy payoffs</th><td>No</td><td>34 strategies, plus your own legs</td></tr>
+      </tbody>
+    </table></div>
+    <p>For cash market prices, use NSE's. For F&amp;O, use this one. They work side by side.</p>
+    <h2>What it does</h2>
     <ul>
-      <li><strong>33 tools</strong> for option chains, expiries, Greeks and implied volatility, payoff and probability of profit, position sizing, margin estimates, open interest, max pain, IV rank, futures basis and rollover, and FII and DII positioning.</li>
-      <li><strong>34 ready strategies</strong>, from covered calls to iron condors, priced leg by leg from the live chain with max profit, max loss and breakevens, plus custom multi-leg positions.</li>
-      <li><strong>Four data sources with automatic fallback</strong>: NSE's current option chain API, the legacy API, the live derivatives feed and finally the official end-of-day F&amp;O bhavcopy, so the server always answers and says plainly when data is end of day.</li>
-      <li><strong>Consistent implied volatility after hours</strong>, solved against the put-call parity level implied by the options themselves, because NSE closing prices are 30-minute averages that disagree with the index close on trending days.</li>
-      <li><strong>Current market rules</strong>: Tuesday expiries for NIFTY since September 2025, a verified holiday calendar and the revised index lot sizes, all covered by tests in CI.</li>
-      <li><strong>One-line install</strong> with <code>npx indian-option-mcp</code> in Claude, Cursor, VS Code or any MCP client, released to npm with trusted publishing from GitHub Actions.</li>
+      <li><strong>36 tools</strong> for chains, expiries, Greeks, payoffs, position sizing, margin estimates, open interest, max pain, IV rank, futures basis and rollover, gamma exposure, and FII and DII positions.</li>
+      <li><strong>34 strategies</strong> priced leg by leg from the live chain, with max profit, max loss and breakevens, before and after trading costs such as STT and stamp duty.</li>
+      <li><strong>Your own positions.</strong> Paste an export from Kite, Upstox, Dhan or Angel One and get profit and loss per leg with net Greeks.</li>
+      <li><strong>It answers when NSE blocks you.</strong> The server tries four NSE sources in order. The last is the official end-of-day file, which works from any network, and the reply says when data is end of day.</li>
+      <li><strong>SENSEX and BANKEX</strong> chains from BSE's end-of-day file.</li>
+      <li><strong>Current rules.</strong> Tuesday NIFTY expiries, revised lot sizes and the 2027 holiday list, all covered by tests.</li>
     </ul>
-    <h2>Result</h2>
-    <p>The most starred and most forked of my open-source projects, and listed on Glama, the MCP server directory.</p>
+    <h2>Before you trade on it</h2>
+    <p>This is a calculator and a data reader, and it is not investment advice. It cannot place orders. The data comes from NSE's public website and can be late, incomplete or blocked, so check the price with your broker.</p>
     </div></div>
+  </div>
+</section>
+<section class="block" id="questions" aria-labelledby="h-faq">
+  <div class="wrap">
+    <h2 id="h-faq">Questions</h2>
+    <div class="faq"><details><summary>Does NSE have an MCP server?<svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#ph-plus"/></svg></summary><div class="a"><p>Yes, two. They cover the cash market: live share and index prices, gainers and losers, and end-of-day history. When I checked on 30 December 2026, neither had an option chain, open interest or Greeks. Indian Option MCP covers those.</p></div></details><details><summary>Do I need a broker account or an API key?<svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#ph-plus"/></svg></summary><div class="a"><p>No. It reads NSE&#x27;s public data. If you have a Zerodha Kite Connect key you can add it as an extra data source, and that is optional.</p></div></details><details><summary>How is it different from Zerodha&#x27;s Kite MCP?<svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#ph-plus"/></svg></summary><div class="a"><p>Kite MCP connects an assistant to your Zerodha account. Indian Option MCP works without any account and is built for analysis: IV rank, max pain, gamma exposure, strategy payoffs. You can run both.</p></div></details><details><summary>Does it work after market hours?<svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#ph-plus"/></svg></summary><div class="a"><p>Yes. When the live NSE pages are closed or blocked, it uses the official end-of-day F&amp;O file from the last session and says so in the answer.</p></div></details><details><summary>Which AI assistants does it work with?<svg class="icon" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#ph-plus"/></svg></summary><div class="a"><p>Any MCP client: Claude Code, Claude Desktop, Cursor, VS Code and others. It installs from npm with one line.</p></div></details></div>
   </div>
 </section>
 </main>
@@ -78,19 +102,20 @@
   </div>
   <div class="wrap">
     <div class="foot-cols">
-      <div class="f-about"><a class="brand" href="/"><img src="/assets/img/logo.svg" width="1969" height="453" alt="DevShipIt home"></a><p>DevShipIt is where Dev Agarwalla, a freelance full-stack developer in Bengaluru, ships products, case studies and client work.</p></div>
+      <div class="f-about"><a class="brand" href="/"><img src="/assets/img/logo.svg" width="1969" height="453" alt="DevShipIt home"></a><p>DevShipIt is Dev Agarwalla, a freelance full-stack developer in Bengaluru, and the products he builds and runs.</p></div>
       <div><h3>Work</h3><ul>
         <li><a href="/work/">All work</a></li>
         <li><a href="/work/jantahr/">JantaHR</a></li>
         <li><a href="/work/rentwise/">RentWise</a></li>
+        <li><a href="/work/stoop/">Stoop</a></li>
         <li><a href="/work/indian-option-mcp/">Indian Option MCP</a></li>
         <li><a href="/work/linkedin-mcp/">linkedin-mcp</a></li>
-        <li><a href="/work/isp-evidence/">ISP Evidence</a></li>
       </ul></div>
       <div><h3>Company</h3><ul>
         <li><a href="/about/">About</a></li>
         <li><a href="/services/">Services</a></li>
         <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/website-cost-india/">Website cost in India</a></li>
         <li><a href="/terms/">Terms</a></li>
         <li><a href="/privacy/">Privacy</a></li>
         <li><a href="/refunds/">Cancellation and refunds</a></li>

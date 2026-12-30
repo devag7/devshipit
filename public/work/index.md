@@ -1,12 +1,12 @@
 # Work and case studies
 
-> Case studies of the products Dev Agarwalla has shipped as DevShipIt: JantaHR, RentWise, Indian Option MCP, linkedin-mcp and ISP Evidence, with stack and links.
+> Five products Dev Agarwalla built and runs: JantaHR payroll, RentWise flat rentals, Stoop team chat, and two MCP servers. What each does, its stack and its source.
 
-Four products I've built and shipped, each with a case study: what it does, how it is built and where to see it.
+Five products I built and run on my own. Each case study says what it does, how it is built and what it can't do yet, with a link to the live thing.
 
 ## JantaHR (Live)
 
-HR and payroll software for Indian companies: PF, ESI, professional tax, LWF and TDS every month, filing-ready files and a compliance calendar. Open source under AGPL-3.0.
+HR and payroll for Indian companies. PF, ESI, professional tax, LWF and TDS every month, files ready to upload, and every due date on a calendar. Free for small teams, open source.
 
 Stack: NestJS, Prisma, PostgreSQL, Next.js, Supabase, Vercel, Razorpay, Expo
 
@@ -14,15 +14,23 @@ Stack: NestJS, Prisma, PostgreSQL, Next.js, Supabase, Vercel, Razorpay, Expo
 
 ## RentWise (Live)
 
-Is your Bangalore rent fair? RentWise prices every listing against the median of real comparable listings, with a rent index, area pages and alerts.
+Flats for rent in Bangalore, with the usual rent for similar flats beside each one. Check a rent, see rent by area, or list a flat free.
 
-Stack: Next.js, TypeScript, PostgreSQL, Redis, Socket.io, Docker, Playwright, Mapbox GL JS, Supabase
+Stack: Next.js, TypeScript, Cloudflare Workers, PostgreSQL, Supabase, MapLibre, Resend
 
 [RentWise case study](https://devshipit.com/work/rentwise/) | [Live product or package](https://rentwise.devshipit.com) | [Source](https://github.com/devag7/rentwise)
 
+## Stoop (Live, in beta)
+
+An open-source Slack alternative: channels, threads, huddles, shared docs and an assistant that asks before it changes anything. Free to host yourself.
+
+Stack: Next.js, TypeScript, tRPC, Drizzle, PostgreSQL, Yjs, Cloudflare Workers, MCP
+
+[Stoop case study](https://devshipit.com/work/stoop/) | [Live product or package](https://stoop.devshipit.com) | [Source](https://github.com/devag7/Stoop)
+
 ## Indian Option MCP (On npm)
 
-A free, open-source MCP server for Indian options (NSE F&O): live option chains, Greeks, 34 strategies, open interest, max pain and IV against realised volatility, inside any AI assistant.
+NSE's own MCP has no option chain. This one does: live chains, Greeks, max pain, IV rank and 34 strategies in Claude, Cursor or any AI assistant. 36 tools, free and open source.
 
 Stack: TypeScript, Node.js, MCP
 
@@ -30,19 +38,13 @@ Stack: TypeScript, Node.js, MCP
 
 ## linkedin-mcp (On npm)
 
-A 24-tool LinkedIn integration for AI assistants, with a built-in safety layer and gated writes.
+A LinkedIn MCP server with 24 tools for profiles, jobs, companies, feed and inbox. It runs on your own computer, and writes stay off until you turn them on.
 
 Stack: TypeScript, Node.js, MCP
 
 [linkedin-mcp case study](https://devshipit.com/work/linkedin-mcp/) | [Live product or package](https://www.npmjs.com/package/linkedin-mcp-tools) | [Source](https://github.com/devag7/linkedin-mcp)
 
-## ISP Evidence (In testing)
-
-An Android app that logs connection drops, latency and jitter, then exports a PDF report you can attach to an ISP complaint.
-
-Stack: Android
-
-[ISP Evidence case study](https://devshipit.com/work/isp-evidence/)
+I also built [ISP Evidence](https://devshipit.com/work/isp-evidence/), an Android app that logs internet drops. It was never released.
 
 ---
 

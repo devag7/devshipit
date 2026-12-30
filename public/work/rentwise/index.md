@@ -1,32 +1,46 @@
 # RentWise
 
-> Case study: RentWise, a Bangalore rental platform built with Next.js, TypeScript, PostgreSQL, Redis and Socket.io.
+> How I built RentWise, a site for renting flats in Bangalore that shows the usual rent beside every flat. Next.js on Cloudflare Workers with Supabase Postgres.
 
-A rental platform for Bangalore that collects listings automatically, pushes updates in real time and gives each kind of user the right level of access.
+Flats for rent in Bangalore, with the usual rent beside each one. You see what similar flats in the same area go for before you call the owner.
 
-[Live demo](https://bit.ly/4uiOams) [Source on GitHub](https://github.com/devag7/rentwise)
+[Open RentWise](https://rentwise.devshipit.com) [Source on GitHub](https://github.com/devag7/rentwise)
 
 - **Role**: Design and development, solo
-- **Built**: March to April 2026 (2.0)
-- **Status**: Live
-- **Stack**: Next.js, TypeScript, PostgreSQL, Redis, Socket.io, Docker, Playwright, Mapbox GL JS, Supabase
+- **Built**: March 2026 to now, redesigned in December
+- **Status**: Live at [rentwise.devshipit.com](https://rentwise.devshipit.com)
+- **Price**: Free for renters and owners
+- **Stack**: Next.js 16, TypeScript, Cloudflare Workers, Supabase (Postgres, Auth, Storage), MapLibre, Resend
+- **License**: MIT
+
+![RentWise home page with a flat search and a To Let board showing the usual rent for a 2BHK in Hebbal](https://devshipit.com/assets/img/rentwise-home.webp)
+
+The home page on 30 December 2026.
+
+![RentWise rent by area page with the median rent for each flat size and the cheapest and most expensive areas for a 2BHK](https://devshipit.com/assets/img/rentwise-areas.webp)
+
+Rent by area, from 797 live listings on 30 December 2026.
 
 ## The problem
 
-Finding a rental in Bangalore means checking several sites and refreshing them by hand. RentWise started in March 2026 as an attempt to put listings in one place and keep them fresh without manual data entry.
+Half of the 2BHK flats to let in Bangalore ask between ₹20,000 and ₹40,000 a month (RentWise, 30 December 2026). A listing doesn't tell you where in that range it should sit.
 
 ## What I built
 
-- **Automated listing collection.** Playwright scrapers running in Docker containers gather listings automatically.
-- **Real-time updates.** Socket.io pushes changes to open sessions over WebSockets, so users see new data without reloading.
-- **Role-based access.** Four roles (guest, user, landlord and admin) each see and can do different things.
-- **Maps.** Mapbox GL JS powers the map views.
-- **Rent figures for the city.** The [Bangalore rent page](https://rentwise.devshipit.com/bangalore/rent) shows this month's median rent for a 1BHK, 2BHK and 3BHK, the cheapest and most expensive areas, and a page for each area, all worked out from live listings.
-- **Typed end to end.** The app is written in TypeScript on Next.js, with PostgreSQL (through Supabase) for data and Redis alongside it.
+- **The usual rent on every flat.** Each flat is compared with others of the same size in the same area that are to let now. With fewer than three to compare, it says so and gives no verdict.
+- **[Check a rent](https://rentwise.devshipit.com/check).** Type "2BHK HSR 42k" and you get the usual rent there, plus cheaper flats nearby.
+- **[Rent by area](https://rentwise.devshipit.com/bangalore/rent).** A page for each area and flat size with the median rent and the usual range.
+- **[What do you pay?](https://rentwise.devshipit.com/my-rent)** Renters add their own rent without an account. Their figures appear only once five people in the same group have answered.
+- **Owners list free.** A new listing waits for approval before it goes live, tenants write to the owner directly, and there is no brokerage.
+- **Email alerts** for an area, with one-click unsubscribe.
 
-## RentWise 2.0
+## How it runs
 
-In March and April 2026 I rebuilt the project as RentWise 2.0 and wrote it up as a university academic report, matching the exact formatting my university requires. It is the project I treat as the centerpiece of my portfolio.
+The site is a Next.js app on Cloudflare Workers. Supabase holds the database, sign-in and photos, and the medians are worked out in SQL so every page shows the same figure. Scheduled jobs keep listings fresh and take down flats that are gone.
+
+## If you run a property agency
+
+This is the closest thing I can show you to your own site: search by area, size and rent, a page for every area that Google can index, owners adding their own flats, an approval queue and email alerts. [Here is how a project with me works](https://devshipit.com/services/).
 
 ---
 

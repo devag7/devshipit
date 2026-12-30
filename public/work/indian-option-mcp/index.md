@@ -1,34 +1,79 @@
-# Indian Option MCP
+# Indian Option MCP: an NSE option chain MCP server
 
-> Case study: Indian Option MCP, a free, open-source MCP server that puts live NSE option chains, Greeks, 34 strategies and IV analysis inside AI assistants.
+> An NSE option chain MCP server for Claude, Cursor and other AI assistants: live chains, Greeks, max pain, IV rank and 34 strategies. Free, open source, no API key.
 
-An options desk for NSE F&O inside your AI assistant: live option chains, Greeks, 34 strategies, open interest and implied against realised volatility, asked for in plain English. Free, open source and with no API key.
+An MCP server that gives Claude, Cursor or any AI assistant the NSE option chain. Ask for max pain, Greeks, IV rank or a priced iron condor in plain English. Free, with no API key and no broker account.
 
 [Source on GitHub](https://github.com/devag7/Indian-Option-MCP) [View on npm](https://www.npmjs.com/package/indian-option-mcp)
 
 - **Role**: Design, development and publishing, solo
-- **Built**: June 2026, version 1.3 in December 2026
-- **Status**: Published on npm
+- **Built**: June 2026 to now, version 1.7 in December
+- **Status**: Published on npm, MCP Registry and Glama
 - **Package**: indian-option-mcp
 - **Stack**: TypeScript, Node.js, MCP
 - **License**: MIT
 
-## The problem
+![Part of a live NIFTY option chain from Indian Option MCP with ATM IV, realised volatility and India VIX](https://devshipit.com/assets/img/indian-option-mcp-chain.webp)
 
-Options traders in India juggle a broker terminal, an analytics platform, a spreadsheet and a Black-Scholes calculator to answer simple questions such as whether NIFTY options are cheap today or where open interest puts support. AI assistants could answer these in one sentence, but they have no reliable way to read Indian derivatives data, and the usual NSE scrapers break after market hours, after an API change or on any network NSE blocks.
+Part of the live NIFTY chain on 2 December 2026, 10:29 AM IST.
 
-## What I built
+## Install
 
-- **33 tools** for option chains, expiries, Greeks and implied volatility, payoff and probability of profit, position sizing, margin estimates, open interest, max pain, IV rank, futures basis and rollover, and FII and DII positioning.
-- **34 ready strategies**, from covered calls to iron condors, priced leg by leg from the live chain with max profit, max loss and breakevens, plus custom multi-leg positions.
-- **Four data sources with automatic fallback**: NSE's current option chain API, the legacy API, the live derivatives feed and finally the official end-of-day F&O bhavcopy, so the server always answers and says plainly when data is end of day.
-- **Consistent implied volatility after hours**, solved against the put-call parity level implied by the options themselves, because NSE closing prices are 30-minute averages that disagree with the index close on trending days.
-- **Current market rules**: Tuesday expiries for NIFTY since September 2025, a verified holiday calendar and the revised index lot sizes, all covered by tests in CI.
-- **One-line install** with `npx indian-option-mcp` in Claude, Cursor, VS Code or any MCP client, released to npm with trusted publishing from GitHub Actions.
+You need Node.js 20 or newer. For Claude Code:
 
-## Result
+`claude mcp add indian-options -- npx -y indian-option-mcp`
 
-The most starred and most forked of my open-source projects, and listed on Glama, the MCP server directory.
+For Claude Desktop, Cursor, VS Code and other clients, the config to paste is in the [README](https://github.com/devag7/Indian-Option-MCP#readme). Then ask "Show me the NIFTY option chain".
+
+## NSE has its own MCP. It has no option chain.
+
+I checked both of NSE's MCP servers on 30 December 2026.
+
+| What you ask for | NSE's two servers | Indian Option MCP |
+| --- | --- | --- |
+| Tools | 43 | 36 |
+| Share and index prices, gainers, losers | Yes | Spot prices only |
+| Option chain, strikes and expiries | No | Yes |
+| Greeks and implied volatility | No | Yes |
+| Open interest, max pain, PCR | No | Yes |
+| Strategy payoffs | No | 34 strategies, plus your own legs |
+
+For cash market prices, use NSE's. For F&O, use this one. They work side by side.
+
+## What it does
+
+- **36 tools** for chains, expiries, Greeks, payoffs, position sizing, margin estimates, open interest, max pain, IV rank, futures basis and rollover, gamma exposure, and FII and DII positions.
+- **34 strategies** priced leg by leg from the live chain, with max profit, max loss and breakevens, before and after trading costs such as STT and stamp duty.
+- **Your own positions.** Paste an export from Kite, Upstox, Dhan or Angel One and get profit and loss per leg with net Greeks.
+- **It answers when NSE blocks you.** The server tries four NSE sources in order. The last is the official end-of-day file, which works from any network, and the reply says when data is end of day.
+- **SENSEX and BANKEX** chains from BSE's end-of-day file.
+- **Current rules.** Tuesday NIFTY expiries, revised lot sizes and the 2027 holiday list, all covered by tests.
+
+## Before you trade on it
+
+This is a calculator and a data reader, and it is not investment advice. It cannot place orders. The data comes from NSE's public website and can be late, incomplete or blocked, so check the price with your broker.
+
+## Questions
+
+### Does NSE have an MCP server?
+
+Yes, two. They cover the cash market: live share and index prices, gainers and losers, and end-of-day history. When I checked on 30 December 2026, neither had an option chain, open interest or Greeks. Indian Option MCP covers those.
+
+### Do I need a broker account or an API key?
+
+No. It reads NSE's public data. If you have a Zerodha Kite Connect key you can add it as an extra data source, and that is optional.
+
+### How is it different from Zerodha's Kite MCP?
+
+Kite MCP connects an assistant to your Zerodha account. Indian Option MCP works without any account and is built for analysis: IV rank, max pain, gamma exposure, strategy payoffs. You can run both.
+
+### Does it work after market hours?
+
+Yes. When the live NSE pages are closed or blocked, it uses the official end-of-day F&O file from the last session and says so in the answer.
+
+### Which AI assistants does it work with?
+
+Any MCP client: Claude Code, Claude Desktop, Cursor, VS Code and others. It installs from npm with one line.
 
 ---
 

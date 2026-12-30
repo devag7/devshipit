@@ -77,7 +77,7 @@ test("homepage structured data: site name, business, person and FAQ that matches
 });
 
 test("case studies describe their product, JantaHR with real prices", async () => {
-  const types = { jantahr: "SoftwareApplication", rentwise: "WebApplication", "indian-option-mcp": "SoftwareApplication", "linkedin-mcp": "SoftwareApplication", "isp-evidence": "MobileApplication" };
+  const types = { jantahr: "SoftwareApplication", rentwise: "WebApplication", stoop: "SoftwareApplication", "indian-option-mcp": "SoftwareApplication", "linkedin-mcp": "SoftwareApplication", "isp-evidence": "MobileApplication" };
   for (const [slug, type] of Object.entries(types)) {
     const node = graphOf(await pub(`work/${slug}/index.html`)).find((n) => n["@id"] === `https://devshipit.com/work/${slug}/#product`);
     assert.equal(node["@type"], type, slug);
